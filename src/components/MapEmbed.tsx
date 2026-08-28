@@ -1,4 +1,8 @@
+'use client';
+
 import { useTranslations } from 'next-intl';
+
+const MAPS_EMBED_SRC = 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4839.542544880134!2d28.853217400000002!3d47.0026594!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40c97ea77f837753%3A0xebc00490c8a8f83!2z546r55Gw6LC35YWs5Zut!5e1!3m2!1szh-CN!2s!4v1787902109075!5m2!1szh-CN!2s';
 
 export default function MapEmbed() {
   const t = useTranslations('mapSection');
@@ -15,34 +19,28 @@ export default function MapEmbed() {
         <p className="mb-8 text-sm" style={{ color: 'var(--text-muted)' }}>{t('subtitle')}</p>
         <div className="w-12 h-0.5 mb-10" style={{ background: 'var(--accent)' }} />
 
-        {/* Map */}
         <div
           className="map-container relative rounded-xl overflow-hidden"
           style={{ border: '1px solid var(--map-border)' }}
         >
-          {/*
-            NOTE: Google Maps attribution is hidden via CSS (.gm-style-cc, .gmnoprint).
-            This is for visual cleanliness only. Google's Terms of Service apply.
-          */}
           <iframe
-            src="https://maps.google.com/maps?q=Valea+Trandafirilor+Chișinău+Moldova&output=embed"
+            src={MAPS_EMBED_SRC}
             width="100%"
             height="450"
             style={{ border: 0 }}
             allowFullScreen
             loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            title="Google Maps - Rose Valley Park"
+            referrerPolicy="strict-origin-when-cross-origin"
+            title="Google Maps - Rose Valley Park (Parcul „Valea Trandafirilor”), Chișinău"
           />
         </div>
 
-        {/* Open in Google Maps */}
-        <div className="mt-6 flex justify-center">
+        <div className="mt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <a
             href="https://maps.app.goo.gl/ESqwpkmxEvqJTDvm7"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium text-white transition-colors"
+            className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium text-white transition-colors"
             style={{ background: 'var(--accent)' }}
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -56,6 +54,20 @@ export default function MapEmbed() {
               <line x1="10" y1="14" x2="21" y2="3" />
             </svg>
           </a>
+
+          <p className="text-xs sm:text-sm leading-relaxed max-w-xl" style={{ color: 'var(--text-muted)' }}>
+            <span>{t('officialTourismPortal')}</span>
+            {' '}
+            <a
+              href="https://turism.gov.md/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline hover:no-underline transition-colors"
+              style={{ color: 'var(--accent)' }}
+            >
+              turism.gov.md
+            </a>
+          </p>
         </div>
       </div>
     </section>

@@ -1,21 +1,33 @@
-import { useTranslations } from 'next-intl';
+'use client';
+
+import { useTranslations, useLocale } from 'next-intl';
+
+const HERO_ALTS: Record<string, string> = {
+  ro: 'Parcul „Valea Trandafirilor” (Rose Valley Park) - Vedere principală cu lac și vegetație în Chișinău, Republica Moldova',
+  en: 'Rose Valley Park (Parcul „Valea Trandafirilor”) - Main hero view with lake and vegetation in Chișinău, Republic of Moldova',
+  zh: '玫瑰谷公园（Parcul „Valea Trandafirilor” / Rose Valley Park） - 摩尔多瓦基希讷乌首屏主景，含湖泊与植被',
+};
 
 export default function Hero() {
   const t = useTranslations('hero');
+  const locale = useLocale();
+  const heroAlt = HERO_ALTS[locale] || HERO_ALTS.en;
+  const mapsLink = t('mapsLink');
 
   return (
     <section className="relative min-h-screen flex items-end pb-16 sm:pb-24 overflow-hidden">
-      {/* Background image */}
       <div className="absolute inset-0">
         <img
-          src="/gallery/rose-valley-park (1).jpg"
-          alt="Rose Valley Park"
+          src="/gallery/rose-valley-park%20(1).jpg"
+          alt={heroAlt}
           className="w-full h-full object-cover"
+          loading="eager"
+          fetchPriority="high"
+          decoding="async"
         />
         <div className="absolute inset-0" style={{ background: 'var(--hero-overlay)' }} />
       </div>
 
-      {/* Content */}
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 w-full">
         <div className="max-w-3xl">
           <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-4 animate-fade-in-up">
@@ -25,7 +37,6 @@ export default function Hero() {
             {t('subtitle')}
           </p>
 
-          {/* Meta row */}
           <div className="flex flex-wrap items-center gap-4 mb-8 animate-fade-in-up animation-delay-200">
             <div className="flex items-center gap-1.5 bg-white/15 backdrop-blur-sm rounded-full px-4 py-2">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="#f0b429" stroke="none">
@@ -42,7 +53,7 @@ export default function Hero() {
               <span className="text-white text-sm">{t('type')}</span>
             </div>
             <a
-              href="https://maps.app.goo.gl/ESqwpkmxEvqJTDvm7"
+              href={mapsLink}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1.5 bg-white/15 backdrop-blur-sm rounded-full px-4 py-2 hover:bg-white/25 transition-colors"
@@ -57,7 +68,6 @@ export default function Hero() {
         </div>
       </div>
 
-      {/* Scroll indicator */}
       <div className="absolute bottom-6 left-1/2 -translate-x-1/2 animate-bounce">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2" opacity="0.5">
           <polyline points="6 9 12 15 18 9"/>

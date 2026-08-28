@@ -1,32 +1,26 @@
 'use client';
 
-import { useTranslations, useMessages } from 'next-intl';
+import { useTranslations, useMessages, useLocale } from 'next-intl';
 import { useState, useCallback } from 'react';
 
-const photos = [
-  { src: '/gallery/rose-valley-park (1).jpg', alt: 'Rose Valley Park Photo 1' },
-  { src: '/gallery/rose-valley-park (2).jpg', alt: 'Rose Valley Park Photo 2' },
-  { src: '/gallery/rose-valley-park (3).jpg', alt: 'Rose Valley Park Photo 3' },
-  { src: '/gallery/rose-valley-park (4).jpg', alt: 'Rose Valley Park Photo 4' },
-  { src: '/gallery/rose-valley-park (5).jpg', alt: 'Rose Valley Park Photo 5' },
-  { src: '/gallery/rose-valley-park (6).jpg', alt: 'Rose Valley Park Photo 6' },
-  { src: '/gallery/rose-valley-park (7).jpg', alt: 'Rose Valley Park Photo 7' },
-  { src: '/gallery/rose-valley-park (8).jpg', alt: 'Rose Valley Park Photo 8' },
-  { src: '/gallery/rose-valley-park (9).jpg', alt: 'Rose Valley Park Photo 9' },
-  { src: '/gallery/rose-valley-park (10).jpg', alt: 'Rose Valley Park Photo 10' },
-  { src: '/gallery/rose-valley-park (11).jpg', alt: 'Rose Valley Park Photo 11' },
-  { src: '/gallery/rose-valley-park (12).jpg', alt: 'Rose Valley Park Photo 12' },
-  { src: '/gallery/rose-valley-park (13).jpg', alt: 'Rose Valley Park Photo 13' },
-  { src: '/gallery/rose-valley-park (14).jpg', alt: 'Rose Valley Park Photo 14' },
-  { src: '/gallery/rose-valley-park (15).jpg', alt: 'Rose Valley Park Photo 15' },
-  { src: '/gallery/rose-valley-park (16).jpg', alt: 'Rose Valley Park Photo 16' },
-  { src: '/gallery/rose-valley-park (17).jpg', alt: 'Rose Valley Park Photo 17' },
-  { src: '/gallery/rose-valley-park (18).jpg', alt: 'Rose Valley Park Photo 18' },
-];
+const GALLERY_BASE = '/gallery/rose-valley-park%20';
+
+const photos = Array.from({ length: 18 }, (_, i) => ({
+  src: `${GALLERY_BASE}(${i + 1}).jpg`,
+}));
+
+const LOCALE_CAPTION_PREFIX: Record<string, string> = {
+  ro: ' — Parcul „Valea Trandafirilor” (Rose Valley Park), Chișinău, Republica Moldova',
+  en: ' — Rose Valley Park (Parcul „Valea Trandafirilor”), Chișinău, Republic of Moldova',
+  zh: ' — 玫瑰谷公园（Parcul „Valea Trandafirilor” / Rose Valley Park），摩尔多瓦共和国基希讷乌',
+};
 
 export default function Gallery() {
   const t = useTranslations('gallery');
   const messages = useMessages() as any;
+  const locale = useLocale();
+  const prefix = LOCALE_CAPTION_PREFIX[locale] || LOCALE_CAPTION_PREFIX.en;
+
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isLightboxOpen, setIsLightboxOpen] = useState(false);
   const [showAll, setShowAll] = useState(false);
@@ -34,7 +28,7 @@ export default function Gallery() {
 
   const galleryPhotos = photos.map((photo, i) => ({
     ...photo,
-    alt: captions[i] || photo.alt,
+    alt: `${captions[i] || `Rose Valley Park scenic view ${i + 1}`}${prefix}`,
   }));
 
   const goToPrevious = useCallback(() => {
@@ -63,29 +57,34 @@ export default function Gallery() {
 
           <div className="relative">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
-              {(showAll ? galleryPhotos : galleryPhotos.slice(0, 8)).map((photo, i) => (
-                <div
-                  key={i}
-                  className={`gallery-item relative group cursor-pointer ${i === 0 && !showAll ? 'col-span-2 row-span-2' : ''}`}
-                  onClick={() => {
-                    setCurrentIndex(i);
-                    openLightbox();
-                  }}
-                >
-                  <img
-                    src={photo.src}
-                    alt={photo.alt}
-                    className="w-full h-full object-cover rounded-lg"
-                    style={{ minHeight: i === 0 ? '400px' : '180px' }}
-                    loading="lazy"
-                  />
-                  <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors rounded-lg flex items-end">
-                    <p className="text-white text-sm p-3 opacity-0 group-hover:opacity-100 transition-opacity">
-                      {photo.alt}
-                    </p>
+              {(showAll ? galleryPhotos : galleryPhotos.slice(0, 8)).map((photo, i) => {
+                const isHero = i === 0 && !showAll;
+                return (
+                  <div
+                    key={i}
+                    className={`gallery-item relative group cursor-pointer ${isHero ? 'col-span-2 row-span-2' : ''}`}
+                    onClick={() => {
+                      setCurrentIndex(i);
+                      openLightbox();
+                    }}
+                  >
+                    <img
+                      src={photo.src}
+                      alt={photo.alt}
+                      className="w-full h-full object-cover rounded-lg"
+                      style={{ minHeight: isHero ? '400px' : '180px' }}
+                      loading={isHero ? 'eager' : 'lazy'}
+                      fetchPriority={isHero ? 'high' : 'auto'}
+                      decoding="async"
+                    />
+                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors rounded-lg flex items-end">
+                      <p className="text-white text-sm p-3 opacity-0 group-hover:opacity-100 transition-opacity">
+                        {photo.alt}
+                      </p>
+                    </div>
                   </div>
-                </div>
-              ))}
+                );
+              })}
             </div>
 
             {showAll && (
@@ -175,6 +174,7 @@ export default function Gallery() {
             alt={galleryPhotos[currentIndex].alt}
             className="max-w-[90vw] max-h-[85vh] object-contain rounded-lg"
             onClick={(e) => e.stopPropagation()}
+            loading="lazy"
           />
 
           <button
@@ -188,7 +188,7 @@ export default function Gallery() {
           </button>
 
           <div className="absolute bottom-4 left-1/2 -translate-x-1/2 text-white text-sm">
-            {currentIndex + 1} / {galleryPhotos.length}
+            {currentIndex + 1} / {galleryPhotos.length} — {galleryPhotos[currentIndex].alt}
           </div>
         </div>
       )}

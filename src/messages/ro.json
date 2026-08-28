@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Rose Valley Park",
-    "description": "Ghid complet pentru Rose Valley Park din Chișinău. Aflați despre acest loc scenic, locația sa, informații de vizitare și sfaturi de călătorie."
+    "title": "Parcul „Valea Trandafirilor” (Chișinău) - Ghid de vizitare & Locație",
+    "description": "Descoperiți Parcul „Valea Trandafirilor” (Rose Valley Park), atracția iconică din Chișinău, Republica Moldova. Consultați harta locației, programul de vizitare, atracții din apropiere precum Lacul Valea Trandafirilor și Piața Marii Adunări Naționale, precum și sfaturile de călătorie."
   },
   "header": {
     "home": "Acasă",
@@ -11,55 +11,90 @@
     "backToHome": "Înapoi la pagina principală"
   },
   "hero": {
-    "title": "Rose Valley Park",
-    "subtitle": "Parc · Chișinău",
-    "rating": "4.6",
-    "reviewCount": "19,089 recenzii",
+    "title": "Parcul „Valea Trandafirilor” (Chișinău)",
+    "subtitle": "Rose Valley Park · Parc · Chișinău",
+    "rating": "4.7",
+    "reviewCount": "19.370 recenzii",
     "type": "Parc",
-    "openMaps": "Vezi pe Google Maps"
+    "openMaps": "Vezi pe Google Maps",
+    "mapsLink": "https://maps.app.goo.gl/ESqwpkmxEvqJTDvm7"
+  },
+  "breadcrumbs": {
+    "label": "Ierarhie geografică",
+    "items": [
+      "Parcul „Valea Trandafirilor”",
+      "Chișinău",
+      "Municipiul Chișinău",
+      "Republica Moldova"
+    ]
   },
   "intro": {
-    "title": "Descoperă Rose Valley Park",
-    "description": "Parcul „Valea Trandafirilor” (Rose Valley Park) este una dintre cele mai frumoase și cunoscute zone de agrement din Chișinău, Moldova. Situat pe malul râului Bâc, parcul oferă o atmosferă relaxantă, fiind perfect pentru plimbări, picnicuri și activități în aer liber. Este un loc favorit atât pentru localnici, cât și pentru turiști.",
+    "title": "Despre Parcul „Valea Trandafirilor” (Rose Valley Park)",
+    "equivalenceStatement": "Bine ați venit la <strong>Parcul „Valea Trandafirilor”</strong>, recunoscut pe scară largă drept <strong>Rose Valley Park</strong> — atracția centrală a cărei denumire este sinunimă cu identitatea brandului site-ului. Situat în inima <strong>Chișinăului</strong>, municipiul <strong>Chișinău</strong>, <strong>Republica Moldova</strong>, această destinație servește drept nod principal pentru turiștii care vizitează regiunea.",
+    "description": "Parcul „Valea Trandafirilor” (Rose Valley Park) este una dintre cele mai frumoase și cunoscute zone de agrement din Chișinău, Republica Moldova. Situat pe malul râului Bâc, parcul oferă o atmosferă relaxantă, fiind perfect pentru plimbări, picnicuri și activități în aer liber. Este un loc favorit atât pentru localnici, cât și pentru turiști.",
     "visitGuide": {
       "title": "Sfaturi de vizitare",
       "items": [
         "Parcul este accesibil pe tot parcursul anului și intrarea este gratuită.",
         "Loc excelent pentru picnicuri sau plimbări relaxante pe aleile pitorești.",
-        "Of eră o priveliște minunată asupra lacului și a vegetației abundente."
+        "Oferă o priveliște minunată asupra lacului și a vegetației abundente."
       ]
     },
     "alsoKnownAs": {
-      "title": "Momentul culmine",
+      "title": "Repere (Highlights)",
       "items": [
         "Lacul Valea Trandafirilor",
-        "Aleile pitorești",
-        "Zone de picnic",
-        "Vegetație abundentă"
+        "Aleile pitorești cu trandafiri",
+        "Zone amenajate de picnic",
+        "Vegetație abundentă & biodiversitate"
+      ]
+    },
+    "nearbyCluster": {
+      "title": "Repere și atracții din jurul Rose Valley Park",
+      "leadIn": "Când vizitați <strong>Parcul „Valea Trandafirilor”</strong> (Rose Valley Park), vizitatorii pot explora cu ușurință reperele istorice și punctele de interes din împrejurimi, inclusiv <strong>Lacul Valea Trandafirilor</strong> și <strong>Piața Marii Adunări Naționale (Piața Marii Adunări Naționale)</strong>, precum și Primăria Chișinăului și centrul istoric al capitalei.",
+      "landmarks": [
+        {
+          "name": "Lacul Valea Trandafirilor",
+          "desc": "Lacul pitoresc din inima parcului, cu priveliști panoramice și zone de relaxare."
+        },
+        {
+          "name": "Piața Marii Adunări Naționale",
+          "desc": "Piața centrală a Chișinăului, cu clădiri istorice și evenimente publice importante."
+        }
       ]
     }
   },
   "knowledge": {
-    "title": "Despre Rose Valley Park",
+    "title": "Despre Parcul „Valea Trandafirilor” (Rose Valley Park) — Context & Semnificație",
     "sections": [
       {
-        "id": "history",
-        "title": "Istoric",
-        "content": "Parcul „Valea Trandafirilor” a fost înființat în secolul al XX-lea și a devenit rapid una dintre principalele atracții recreative din Chișinău. Numele său provine de la culturile bogate de trandafiri care au fost plantați aici, transformând zona într-un adevărat paradis floral."
+        "id": "about",
+        "title": "Despre Parcul „Valea Trandafirilor”",
+        "content": "Parcul „Valea Trandafirilor”, cunoscut internațional sub numele de Rose Valley Park, este cea mai extinsă și mai vizitată zonă verde urbană din capitala Moldovei. Integrat în perimetrul central al Chișinăului, pe malul râului Bâc, el constituie un veritabil laborator de biodiversitate și un spațiu de referință pentru comunitatea locală."
       },
       {
-        "id": "layout",
-        "title": "Geografie și amenajare",
-        "content": "Parcul este situat în apropierea centrului Chișinăului și se întinde de-a lungul malului râului Bâc. Amenajarea include alei pietonale, bănci, zone de relaxare și un lac pitoresc unde vizitatorii se pot relaxa și bucura de natură."
+        "id": "location",
+        "title": "Locație & Cum să vizitați Rose Valley Park în Chișinău",
+        "content": "Parcul este situat în apropierea centrului Chișinăului și se întinde de-a lungul malului râului Bâc, la adresa Strada Valea Trandafirilor. Locația sa centrală permite acces ușor pe jos, cu transportul public sau cu autovehiculul personal. Amenajarea include alei pietonale, bănci, zone de relaxare și un lac pitoresc unde vizitatorii se pot relaxa și bucura de natură."
+      },
+      {
+        "id": "nearby",
+        "title": "Repere și atracții din jurul Rose Valley Park",
+        "content": "În imediata vecinătate a parcului se găsesc mai multe repere de interes turistic și cultural: Lacul Valea Trandafirilor (în interiorul perimetrului), Piața Marii Adunări Naționale, Primăria Chișinăului, Catedrala Adormirea Maicii Domnului, precum și numeroase clădiri istorice din centrul vechi al capitalei."
+      },
+      {
+        "id": "history",
+        "title": "Istorie și semnificație a Parcului „Valea Trandafirilor”",
+        "content": "Parcul „Valea Trandafirilor” a fost înființat în secolul al XX-lea și a devenit rapid una dintre principalele atracții recreative din Chișinău. Numele său provine de la culturile bogate de trandafiri care au fost plantați aici, transformând zona într-un adevărat paradis floral. De-a lungul deceniilor, parcul a găzduit evenimente culturale, festivaluri și activități în aer liber, devenind un simbol al vieții comunitare din capitală."
       },
       {
         "id": "culture",
-        "title": "Semnificație culturală",
+        "title": "Semnificație culturală & Rol social",
         "content": "Fiind unul dintre cele mai populare locuri de agrement din capitala Moldovei, parcul găzduiește adesea evenimente culturale, festivaluri și activități în aer liber, fiind un punct de întâlnire important pentru comunitatea locală."
       },
       {
         "id": "biodiversity",
-        "title": "Floră și faună",
+        "title": "Ecologie, floră și faună",
         "content": "Parcul găzduiește o varietate impresionantă de specii de plante, inclusiv numeroase soiuri de trandafiri, arbori ornamentali și floră spontană. Aici își găsesc adăpost numeroase specii de păsări, fiind un refugiu urban important pentru biodiversitate."
       },
       {
@@ -77,14 +112,14 @@
     "typeValue": "Parc",
     "country": "Țară",
     "countryValue": "Republica Moldova",
-    "city": "Oraș",
-    "cityValue": "Chișinău",
+    "city": "Oraș / Localitate",
+    "cityValue": "Chișinău (Municipiul Chișinău)",
     "googleRating": "Evaluare Google",
-    "googleRatingValue": "4.6 (19,089)",
-    "address": "Adresă",
-    "addressValue": "Strada Valea Trandafirilor, Chișinău, Moldova",
-    "plusCode": "Cod Plus",
-    "plusCodeValue": "2V33+37 Chișinău, Moldova"
+    "googleRatingValue": "4.7 (19.370)",
+    "address": "Adresa fizică",
+    "addressValue": "Strada Valea Trandafirilor, Chișinău, Republica Moldova",
+    "plusCode": "Plus Code",
+    "plusCodeValue": "2V33+37 Chișinău, Republica Moldova"
   },
   "hours": {
     "title": "Program de vizitare",
@@ -100,73 +135,73 @@
   "tickets": {
     "title": "Informații despre bilete",
     "park": "Vizitarea parcului",
-    "parkPrice": "Intrare gratuită",
+    "parkPrice": "Intrare gratuită (Acces public)",
     "parking": "Parcare",
     "parkingPrice": "Parcare disponibilă în apropiere (gratuită sau cu plată)",
     "guided": "Tururi ghidate",
-    "guidedPrice": "Auto-vizitare"
+    "guidedPrice": "Auto-vizitare (fără ghid obligatoriu)"
   },
   "transport": {
-    "title": "Cum să ajungeți",
+    "title": "Cum să ajungeți la Parcul „Valea Trandafirilor” (Chișinău)",
     "fromCenter": "Din centrul Chișinăului",
     "fromCenterDesc": "Parcul este situat la o distanță accesibilă de mers pe jos din centrul orașului.",
-    "fromStation": "Din stația de autobuz",
+    "fromStation": "Din stația de autobuz / Gara",
     "fromStationDesc": "Accesibil cu transportul public local, stații în apropiere.",
-    "fromAirport": "De la aeroport",
+    "fromAirport": "De la Aeroportul Internațional Chișinău",
     "fromAirportDesc": "De la Aeroportul Internațional Chișinău, puteți lua un taxi sau transportul public spre centrul orașului.",
     "publicTransport": "Transport public",
-    "publicTransportDesc": "Legaturi bune cu rețeaua de transport public din Chișinău, cu stații în apropiere.",
+    "publicTransportDesc": "Legături bune cu rețeaua de transport public din Chișinău, cu stații în apropiere.",
     "walking": "Mers pe jos",
     "walkingDesc": "Accesibil pe jos din mai multe zone ale orașului, fiind situat central.",
-    "driving": "Cu mașina",
+    "driving": "Cu autovehiculul personal",
     "drivingDesc": "Accesibil cu mașina, cu opțiuni de parcare în apropiere."
   },
   "route": {
-    "title": "Traseu recomandat",
+    "title": "Traseu recomandat — Parcul „Valea Trandafirilor”",
     "overview": "O plimbare relaxantă prin parc și împrejurimi.",
     "steps": [
-      "Începeți de la intrarea principală a parcului",
-      "Admirați lacul Valea Trandafirilor",
-      "Plimbați-vă pe aleile pitorești printre trandafiri",
-      "Opriți-vă în zonele de picnic pentru relaxare",
-      "Bucurați-vă de priveliștea asupra vegetației și apei"
+      "Începeți de la intrarea principală a parcului (Strada Valea Trandafirilor)",
+      "Admirați Lacul Valea Trandafirilor și peisajul aquatic",
+      "Plimbați-vă pe aleile pitorești printre trandafiri și copaci seculari",
+      "Opriți-vă în zonele de picnic pentru relaxare și masă",
+      "Bucurați-vă de priveliștea asupra vegetației, apei și râului Bâc"
     ]
   },
   "photoSpots": {
-    "title": "Cele mai bune locuri pentru fotografii",
+    "title": "Top locuri pentru fotografii — Rose Valley Park",
     "spots": [
       {
         "title": "Lacul Valea Trandafirilor",
         "description": "Lacul pitoresc din mijlocul parcului oferă oportunități excelente pentru fotografii de peisaj, mai ales în timpul răsăritului sau apusului.",
         "location": "Centrul parcului",
-        "image": "/gallery/rose-valley-park (1).jpg"
+        "image": "/gallery/rose-valley-park%20(1).jpg"
       },
       {
-        "title": "Aleile cu trandafiri",
+        "title": "Aleile cu trandafiri (Rose Alleys)",
         "description": "Aleile bordate de trandafiri înfloriți oferă un cadru perfect pentru fotografii de primăvară și vară.",
         "location": "Prin tot parc",
-        "image": "/gallery/rose-valley-park (2).jpg"
+        "image": "/gallery/rose-valley-park%20(2).jpg"
       },
       {
         "title": "Zonele de picnic",
         "description": "Zonele amenajate pentru picnic oferă un cadru relaxant pentru fotografii de grup sau portrete.",
         "location": "În parc",
-        "image": "/gallery/rose-valley-park (3).jpg"
+        "image": "/gallery/rose-valley-park%20(3).jpg"
       },
       {
         "title": "Priveliștea asupra vegetației",
         "description": "Vegetația abundentă și copacii bătrâni creează un cadru natural perfect pentru fotografii de natură.",
         "location": "Întregul parc",
-        "image": "/gallery/rose-valley-park (4).jpg"
+        "image": "/gallery/rose-valley-park%20(4).jpg"
       }
     ]
   },
   "hotels": {
-    "title": "Ghid de cazare",
+    "title": "Ghid de cazare — Zonă Rose Valley Park, Chișinău",
     "hotels": [
       {
         "name": "Centrul Chișinăului",
-        "desc": "Zona centrală a Chișinăului oferă acces ușor către Rose Valley Park, cu numeroase hoteluri, restaurante și magazine în apropiere.",
+        "desc": "Zona centrală a Chișinăului oferă acces ușor către Parcul „Valea Trandafirilor”, cu numeroase hoteluri, restaurante și magazine în apropiere.",
         "price": "Recomandat"
       },
       {
@@ -180,17 +215,17 @@
         "price": "Recomandat"
       },
       {
-        "name": "Zona Centru (Piata Marii Adunări Naționale)",
-        "desc": "Inima capitalei, aproape de principalele atracții turistice și la o distanță accesibilă de mers pe jos către Rose Valley Park.",
+        "name": "Zona Centru (Piața Marii Adunări Naționale)",
+        "desc": "Inima capitalei, aproape de principalele atracții turistice și la o distanță accesibilă de mers pe jos către Parcul „Valea Trandafirilor”.",
         "price": "Recomandat"
       }
     ]
   },
   "gallery": {
-    "title": "Galerie foto",
-    "subtitle": "Priveliști din Rose Valley Park",
+    "title": "Galerie foto — Parcul „Valea Trandafirilor”",
+    "subtitle": "Priveliști din Rose Valley Park (Chișinău)",
     "captions": [
-      "Vedere spre lac",
+      "Vedere spre lac (Lacul Valea Trandafirilor)",
       "Trandafiri înfloriți",
       "Alei pitorești",
       "Zone de picnic",
@@ -214,7 +249,7 @@
     "showLess": "Arată mai puține"
   },
   "reviews": {
-    "title": "Recenzii ale vizitatorilor",
+    "title": "Recenzii ale vizitatorilor — Rose Valley Park",
     "declaration": "Recenziile vizitatorilor pot fi vizualizate prin Google Maps.",
     "moreReviews": "Vezi mai multe recenzii pe Google Maps",
     "items": [
@@ -222,7 +257,7 @@
         "name": "Ion P.",
         "rating": 5,
         "date": "2026-04-12",
-        "text": "Unul dintre cele mai frumoase parcuri din Chișinău. Mereu vin aici să mă relaxez și să fac plimbări. Este un loc minunat pentru familie și prieteni."
+        "text": "Absolut unul dintre cele mai frumoase parcuri din Chișinău. Mereu vin aici să mă relaxez și să fac plimbări. Este un loc minunat pentru familie și prieteni."
       },
       {
         "name": "Maria L.",
@@ -257,26 +292,44 @@
     ]
   },
   "mapSection": {
-    "title": "Locația pe hartă",
-    "subtitle": "Strada Valea Trandafirilor, Chișinău, Moldova",
-    "openMaps": "Vezi pe Google Maps"
+    "title": "Locația pe hartă — Rose Valley Park (Strada Valea Trandafirilor, Chișinău)",
+    "subtitle": "Strada Valea Trandafirilor, Chișinău, Republica Moldova",
+    "openMaps": "Vezi pe Google Maps",
+    "officialTourismPortal": "Pentru informații oficiale și actualizări de turism regional, vizitați Portalul Oficial de Turism al Republicii Moldova."
+  },
+  "faq": {
+    "title": "Întrebări frecvente (FAQ) — Parcul „Valea Trandafirilor”",
+    "items": [
+      {
+        "q": "Unde se află Parcul „Valea Trandafirilor” (Rose Valley Park)?",
+        "a": "Parcul „Valea Trandafirilor” (Rose Valley Park) se află pe Strada Valea Trandafirilor, în Chișinău, Republica Moldova, în apropierea centrului orașului, pe malul râului Bâc."
+      },
+      {
+        "q": "Este gratuită intrarea în Parcul „Valea Trandafirilor”?",
+        "a": "Da, Parcul „Valea Trandafirilor” (Rose Valley Park) este un spațiu public și accesul este gratuit pe tot parcursul anului, 24 de ore din 24."
+      },
+      {
+        "q": "Care sunt cele mai importante atracții din apropierea Parcului „Valea Trandafirilor”?",
+        "a": "În apropierea Parcului „Valea Trandafirilor” (Rose Valley Park) se găsesc Lacul Valea Trandafirilor, Piața Marii Adunări Naționale, Primăria Chișinăului și numeroase alte atracții turistice din centrul capitalei."
+      }
+    ]
   },
   "footer": {
-    "brandName": "Parcul Valea Trandafirilor",
-    "brandSubtitle": "Parc · Chișinău",
-    "rights": "© 2026 Asociația Independentă de Cercetare Turistică a Parcului Valea Trandafirilor · Toate drepturile rezervate.",
+    "brandName": "Parcul „Valea Trandafirilor” (Rose Valley Park)",
+    "brandSubtitle": "Parc · Chișinău · Republica Moldova",
+    "rights": "© 2026 Asociația Independentă de Cercetare Turistică a Parcului „Valea Trandafirilor” · Toate drepturile rezervate.",
     "privacy": "Politica de confidențialitate",
     "terms": "Termeni de utilizare",
     "cookies": "Setări cookie",
-    "officialResourcesTitle": "Resurse și informații conexe",
+    "officialResourcesTitle": "Resurse oficiale și informații conexe",
     "officialLinks": {
-      "cultureMinistry": "Ministerul Culturii al RM",
-      "tourismAgency": "Agenția Turismului",
-      "monumentsInspection": "Inspecția Monumentelor",
-      "chisinauCityHall": "Primăria Chișinău",
-      "chisinauProjects": "Proiecte Chișinău"
+      "cultureMinistry": "Ministerul Culturii al Republicii Moldova",
+      "tourismAgency": "Agenția Turismului — Portal Oficial",
+      "monumentsInspection": "Inspecția Monumentelor din Republica Moldova",
+      "chisinauCityHall": "Primăria Municipiului Chișinău",
+      "chisinauProjects": "Proiecte și Turism — Chișinău"
     },
-    "disclaimer": "Acest site este un proiect independent de informații turistice de la terți. Nu suntem afiliați cu guvernul local sau cu orice alte agenții oficiale."
+    "disclaimer": "Acest site este un proiect independent de informații turistice de la terți. Nu suntem afiliați cu guvernul local sau cu orice alte agenții oficiale. Informațiile sunt furnizate exclusiv în scop educațional și de referință."
   },
   "privacy": {
     "title": "Politica de confidențialitate",
@@ -302,7 +355,7 @@
     "sections": [
       {
         "title": "Conținutul și utilizarea site-ului",
-        "content": "Acest site oferă informații despre Rose Valley Park, includând turism, transport și istorie. Tot conținutul este doar pentru referință. Programul real de vizitare și informațiile despre bilete pot suferi modificări în orice moment, vă rugăm să consultați anunțurile oficiale."
+        "content": "Acest site oferă informații despre Parcul „Valea Trandafirilor” (Rose Valley Park), includând turism, transport și istorie. Tot conținutul este doar pentru referință. Programul real de vizitare și informațiile despre bilete pot suferi modificări în orice moment, vă rugăm să consultați anunțurile oficiale."
       },
       {
         "title": "Proprietatea intelectuală",
@@ -334,7 +387,7 @@
     "saved": "Preferințe salvate!"
   },
   "officialManagement": {
-    "title": "Despre Rose Valley Park",
-    "text": "Rose Valley Park (Parcul „Valea Trandafirilor”) este un parc urban major din Chișinău, Republica Moldova, fiind un exemplu perfect de combinare a naturii cu recreerea urbană. Zona este administrată în comun pentru protecția ecologică și operațiunile zilnice de către Primăria Chișinău și departamentele conexe de amenajare peisagistică și mediu."
+    "title": "Despre Parcul „Valea Trandafirilor” (Rose Valley Park)",
+    "text": "Parcul „Valea Trandafirilor” (Rose Valley Park) este un parc urban major din Chișinău, Republica Moldova, fiind un exemplu perfect de combinare a naturii cu recreerea urbană. Zona este administrată în comun pentru protecția ecologică și operațiunile zilnice de către Primăria Municipiului Chișinău și departamentele conexe de amenajare peisagistică și mediu."
   }
 }

@@ -1,11 +1,25 @@
 'use client';
 
-import { useTranslations, useMessages } from 'next-intl';
+import { useTranslations, useMessages, useLocale } from 'next-intl';
+
+const LANDMARK_ALT_SUFFIX: Record<string, string> = {
+  ro: ' — lângă Parcul „Valea Trandafirilor” (Rose Valley Park), Chișinău',
+  en: ' — near Rose Valley Park (Parcul „Valea Trandafirilor”), Chișinău',
+  zh: ' — 玫瑰谷公园（Rose Valley Park / Parcul „Valea Trandafirilor”）周边，基希讷乌',
+};
 
 export default function PhotoSpotsSection() {
   const t = useTranslations('photoSpots');
   const messages = useMessages() as any;
-  const spots = (messages?.photoSpots?.spots || []) as Array<{ title: string; description: string; image?: string; location?: string }>;
+  const locale = useLocale();
+  const suffix = LANDMARK_ALT_SUFFIX[locale] || LANDMARK_ALT_SUFFIX.en;
+
+  const spots = (messages?.photoSpots?.spots || []) as Array<{
+    title: string;
+    description: string;
+    image?: string;
+    location?: string;
+  }>;
 
   return (
     <section className="section-padding">
@@ -27,6 +41,7 @@ export default function PhotoSpotsSection() {
               image={spot.image}
               location={spot.location}
               index={index + 1}
+              altSuffix={suffix}
             />
           ))}
         </div>
@@ -35,24 +50,51 @@ export default function PhotoSpotsSection() {
   );
 }
 
-function PhotoSpotCard({ title, description, image, location, index }: { title: string; description: string; image?: string; location?: string; index: number }) {
+function PhotoSpotCard({
+  title,
+  description,
+  image,
+  location,
+  index,
+  altSuffix,
+}: {
+  title: string;
+  description: string;
+  image?: string;
+  location?: string;
+  index: number;
+  altSuffix: string;
+}) {
   return (
     <div
       className="rounded-xl overflow-hidden"
       style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}
     >
-      {/* Image area */}
       <div
         className="aspect-video relative flex items-center justify-center overflow-hidden"
         style={{ background: 'linear-gradient(135deg, var(--bg-secondary), var(--bg-tertiary))' }}
       >
         {image ? (
-          <img src={image} alt={title} className="w-full h-full object-cover transition-transform hover:scale-105" loading="lazy" />
+          <img
+            src={image}
+            alt={`${title}${altSuffix}`}
+            className="w-full h-full object-cover transition-transform hover:scale-105"
+            loading="lazy"
+            decoding="async"
+          />
         ) : (
           <div className="text-center">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" strokeWidth="1.5" className="mx-auto mb-2 opacity-50">
-              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
-              <circle cx="12" cy="13" r="4"/>
+            <svg
+              width="40"
+              height="40"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="var(--accent)"
+              strokeWidth="1.5"
+              className="mx-auto mb-2 opacity-50"
+            >
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+              <circle cx="12" cy="13" r="4" />
             </svg>
             <span className="text-4xl font-bold opacity-20" style={{ color: 'var(--accent)' }}>
               {index}

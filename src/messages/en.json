@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Rose Valley Park",
-    "description": "Complete guide to Rose Valley Park in Chișinău. Learn about this scenic spot, its location, visiting information, and travel tips."
+    "title": "Rose Valley Park (Chișinău) - Visitor Guide & Location",
+    "description": "Discover Rose Valley Park (Parcul „Valea Trandafirilor”), the iconic landmark in Chișinău, Republic of Moldova. View location map, opening details, nearby Valea Trandafirilor Lake and Great National Assembly Square, and travel tips."
   },
   "header": {
     "home": "Home",
@@ -11,17 +11,27 @@
     "backToHome": "Back to Home"
   },
   "hero": {
-    "title": "Rose Valley Park",
-    "subtitle": "Park · Chișinău",
-    "rating": "4.6",
-    "reviewCount": "19,089 reviews",
+    "title": "Rose Valley Park (Chișinău)",
+    "subtitle": "Parcul „Valea Trandafirilor” · Park · Chișinău",
+    "rating": "4.7",
+    "reviewCount": "19,370 reviews",
     "type": "Park",
     "openMaps": "View on Google Maps",
     "mapsLink": "https://maps.app.goo.gl/ESqwpkmxEvqJTDvm7"
   },
+  "breadcrumbs": {
+    "label": "Geographic Hierarchy",
+    "items": [
+      "Rose Valley Park (Parcul „Valea Trandafirilor”)",
+      "Chișinău",
+      "Chișinău Municipality",
+      "Republic of Moldova"
+    ]
+  },
   "intro": {
-    "title": "Discover Rose Valley Park",
-    "description": "Rose Valley Park (Parcul „Valea Trandafirilor”) is one of the most beautiful and well-known recreational areas in Chișinău, Moldova. Located along the Bâc River, the park offers a relaxing atmosphere, perfect for walks, picnics, and outdoor activities. It is a favorite spot for both locals and tourists.",
+    "title": "About Rose Valley Park (Parcul „Valea Trandafirilor”)",
+    "equivalenceStatement": "Welcome to <strong>Rose Valley Park</strong> — formally designated as <strong>Parcul „Valea Trandafirilor”</strong>. This destination is the central <strong>Rose Valley Park</strong> referenced throughout this domain. Located in the heart of <strong>Chișinău</strong>, <strong>Chișinău Municipality</strong>, <strong>Republic of Moldova</strong>, this site serves as a primary hub for travelers and ecological recreation visitors.",
+    "description": "Rose Valley Park (Parcul „Valea Trandafirilor”) is one of the most beautiful and well-known recreational areas in Chișinău, Republic of Moldova. Located along the Bâc River, the park offers a relaxing atmosphere, perfect for walks, picnics, and outdoor activities. It is a favorite spot for both locals and tourists.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
@@ -34,29 +44,53 @@
       "title": "Highlights",
       "items": [
         "Valea Trandafirilor Lake",
-        "Picturesque alleys",
-        "Picnic areas",
-        "Abundant vegetation"
+        "Picturesque alleys lined with rose plantations",
+        "Designated picnic areas",
+        "Rich vegetation & urban biodiversity"
+      ]
+    },
+    "nearbyCluster": {
+      "title": "Landmarks & Attractions Around Rose Valley Park",
+      "leadIn": "When visiting <strong>Rose Valley Park</strong> (Parcul „Valea Trandafirilor”), visitors can easily explore surrounding historical landmarks and points of interest, including <strong>Valea Trandafirilor Lake</strong> and the <strong>Great National Assembly Square (Piața Marii Adunări Naționale)</strong>, as well as Chișinău City Hall and the historic city center.",
+      "landmarks": [
+        {
+          "name": "Valea Trandafirilor Lake",
+          "desc": "A scenic lake nestled inside the park with panoramic views and relaxation zones."
+        },
+        {
+          "name": "Great National Assembly Square",
+          "desc": "The central square of Chișinău featuring historic buildings and major public events."
+        }
       ]
     }
   },
   "knowledge": {
-    "title": "About Rose Valley Park",
+    "title": "About Rose Valley Park — Context & Significance",
     "sections": [
       {
-        "id": "history",
-        "title": "Historical Background",
-        "content": "Rose Valley Park was established in the 20th century and quickly became one of the main recreational attractions in Chișinău. Its name comes from the rich rose plantations that were planted here, transforming the area into a true floral paradise."
+        "id": "about",
+        "title": "About Rose Valley Park (Parcul „Valea Trandafirilor”)",
+        "content": "Rose Valley Park (Parcul „Valea Trandafirilor”) is the largest and most visited urban green space in the capital of Moldova. Integrated into the central perimeter of Chișinău along the Bâc River, it constitutes a genuine laboratory of biodiversity and a reference space for the local community."
       },
       {
-        "id": "layout",
-        "title": "Geography & Layout",
-        "content": "The park is located near the center of Chișinău and stretches along the Bâc River. The layout includes pedestrian alleys, benches, relaxation areas, and a picturesque lake where visitors can relax and enjoy nature."
+        "id": "location",
+        "title": "Location & How to Visit Rose Valley Park in Chișinău",
+        "content": "The park is located near the center of Chișinău and stretches along the Bâc River at Strada Valea Trandafirilor. Its central location allows easy access on foot, by public transport, or by private vehicle. The layout includes pedestrian alleys, benches, relaxation areas, and a picturesque lake where visitors can unwind and enjoy nature."
+      },
+      {
+        "id": "nearby",
+        "title": "Landmarks & Attractions Around Rose Valley Park",
+        "content": "In the immediate vicinity of the park are several landmarks of touristic and cultural interest: Valea Trandafirilor Lake (inside the perimeter), the Great National Assembly Square, Chișinău City Hall, the Metropolitan Cathedral (Nativity Cathedral), and numerous historic buildings in the old city center."
+      },
+      {
+        "id": "history",
+        "title": "History & Significance of Rose Valley Park (Parcul „Valea Trandafirilor”)",
+        "content": "Rose Valley Park was established in the 20th century and quickly became one of the main recreational attractions in Chișinău. Its name derives from the extensive rose plantations cultivated here, which transformed the area into a true floral paradise. Over the decades, the park has hosted cultural events, festivals, and outdoor activities, becoming a symbol of community life in the capital."
       },
       {
         "id": "culture",
-        "title": "Cultural Significance",
-        "content": "As one of the most popular recreational places in Moldova's capital, the park often hosts cultural events, festivals, and outdoor activities, being an important meeting point for the local community."
+        "title": "Cultural Significance & Social Role",
+        "content": "As one of the most popular recreational places in Moldova's capital, the park often hosts cultural events, festivals, and outdoor activities, serving as an important meeting point for the local community."
       },
       {
         "id": "biodiversity",
@@ -75,25 +109,25 @@
     "officialName": "Official Name",
     "officialNameValue": "Parcul „Valea Trandafirilor”",
     "type": "Attraction Type",
-    "typeValue": "Park",
+    "typeValue": "Urban Park (Tourist Attraction)",
     "country": "Country",
-    "countryValue": "Moldova",
-    "city": "City",
-    "cityValue": "Chișinău",
+    "countryValue": "Republic of Moldova",
+    "city": "City / Locality",
+    "cityValue": "Chișinău (Chișinău Municipality)",
     "googleRating": "Google Rating",
-    "googleRatingValue": "4.6 (19,089)",
-    "address": "Address",
-    "addressValue": "Strada Valea Trandafirilor, Chișinău, Moldova",
+    "googleRatingValue": "4.7 (19,370)",
+    "address": "Street Address",
+    "addressValue": "Strada Valea Trandafirilor, Chișinău, Republic of Moldova",
     "plusCode": "Plus Code",
-    "plusCodeValue": "2V33+37 Chișinău, Moldova"
+    "plusCodeValue": "2V33+37 Chișinău, Republic of Moldova"
   },
   "hours": {
     "title": "Visiting Hours",
     "park": "Site Access",
     "parkTime": "Open year-round (24 hours a day)",
     "bestTime": "Best Time to Visit",
-    "bestTimeSpring": "Spring: Roses and flowers blooming",
-    "bestTimeSummer": "Summer: Sunny days, great for picnics and outdoor activities",
+    "bestTimeSpring": "Spring: Roses and flowers in full bloom",
+    "bestTimeSummer": "Summer: Sunny days, ideal for picnics and outdoor activities",
     "bestTimeAutumn": "Autumn: Beautiful foliage and relaxing atmosphere",
     "bestTimeWinter": "Winter: Picturesque winter landscapes",
     "tip": "The park is open 24/7, accessible at any time of the day."
@@ -101,183 +135,201 @@
   "tickets": {
     "title": "Admission Information",
     "park": "Site Visit",
-    "parkPrice": "Free admission",
+    "parkPrice": "Free admission (Public Access)",
     "parking": "Parking",
     "parkingPrice": "Parking available nearby (free or paid)",
     "guided": "Guided Tours",
-    "guidedPrice": "Self-guided"
+    "guidedPrice": "Self-guided (no mandatory tour)"
   },
   "transport": {
-    "title": "How to Get Here",
-    "fromCenter": "From Chișinău Center",
-    "fromCenterDesc": "The park is within accessible walking distance from the city center.",
-    "fromStation": "From Bus Station",
-    "fromStationDesc": "Accessible by local public transport, with stops nearby.",
-    "fromAirport": "From Airport",
-    "fromAirportDesc": "From Chișinău International Airport, you can take a taxi or public transport to the city center.",
-    "publicTransport": "Public Transport",
-    "publicTransportDesc": "Well connected by Chișinău public transport network, with stops nearby.",
-    "walking": "Walking",
-    "walkingDesc": "Accessible on foot from multiple areas of the city, being centrally located.",
-    "driving": "Driving",
-    "drivingDesc": "Accessible by car, with parking options nearby."
-  },
-  "route": {
-    "title": "Recommended Route",
-    "overview": "Take a leisurely stroll through the park and surroundings.",
-    "steps": [
-      "Start at the main entrance of the park",
-      "Admire the Valea Trandafirilor Lake",
-      "Walk along the picturesque alleys among roses",
-      "Stop at the picnic areas for relaxation",
-      "Enjoy the view of vegetation and water"
-    ]
-  },
-  "photoSpots": {
-    "title": "Top Photo Spots",
-    "spots": [
-      {
-        "title": "Valea Trandafirilor Lake",
-        "description": "The picturesque lake in the middle of the park offers excellent landscape photography opportunities, especially during sunrise or sunset.",
-        "location": "Center of the park",
-        "image": "/gallery/rose-valley-park (1).jpg"
-      },
-      {
-        "title": "Rose Alleys",
-        "description": "Alleys bordered by blooming roses offer a perfect frame for spring and summer photography.",
-        "location": "Throughout the park",
-        "image": "/gallery/rose-valley-park (2).jpg"
-      },
-      {
-        "title": "Picnic Areas",
-        "description": "The landscaped picnic areas offer a relaxing frame for group photos or portraits.",
-        "location": "In the park",
-        "image": "/gallery/rose-valley-park (3).jpg"
-      },
-      {
-        "title": "Vegetation Viewpoint",
-        "description": "The abundant vegetation and old trees create a perfect natural frame for nature photos.",
-        "location": "Throughout the park",
-        "image": "/gallery/rose-valley-park (4).jpg"
-      }
-    ]
-  },
-  "hotels": {
-    "title": "Accommodation Guide",
-    "hotels": [
-      {
-        "name": "Chișinău Center",
-        "desc": "The central area of Chișinău offers easy access to Rose Valley Park, with numerous hotels, restaurants, and shops nearby.",
-        "price": "Recommended"
-      },
-      {
-        "name": "Buiucani Area",
-        "desc": "A quiet and picturesque neighborhood, located near the park, ideal for those seeking peace and fresh air.",
-        "price": "Recommended"
-      },
-      {
-        "name": "Riscani Area",
-        "desc": "Located near the park, this area offers diverse accommodation options, from budget hotels to premium apartments.",
-        "price": "Recommended"
-      },
-      {
-        "name": "Center Area (Great National Assembly Square)",
-        "desc": "The heart of the capital, close to main tourist attractions and within accessible walking distance to Rose Valley Park.",
-        "price": "Recommended"
-      }
-    ]
-  },
-  "gallery": {
-    "title": "Photo Gallery",
-    "subtitle": "Scenic Views of Rose Valley Park",
-    "captions": [
-      "Lake view",
-      "Blooming roses",
-      "Picturesque alleys",
-      "Picnic areas",
-      "Abundant vegetation",
-      "Summer views",
-      "Autumn foliage",
-      "Winter landscapes",
-      "Spring flowers",
-      "Park benches",
-      "Ornamental trees",
-      "Sunset",
-      "Quiet morning",
-      "Abundant nature",
-      "Diverse flora",
-      "Park landscapes",
-      "Pedestrian alleys",
-      "Panoramic view"
-    ],
-    "viewAll": "View on Google Maps",
-    "showAll": "View All Photos",
-    "showLess": "Show Less"
-  },
-  "reviews": {
-    "title": "Visitor Reviews",
-    "declaration": "Visitor feedback can be viewed via Google Maps.",
-    "moreReviews": "View more reviews on Google Maps",
-    "items": [
-      {
-        "name": "Ion P.",
-        "rating": 5,
-        "date": "2026-04-12",
-        "text": "Absolutely one of the most beautiful parks in Chișinău. I always come here to relax and take walks. It's a wonderful place for family and friends."
-      },
-      {
-        "name": "Maria L.",
-        "rating": 5,
-        "date": "2026-03-28",
-        "text": "Perfect place for picnics and walks. The vegetation is superb, and the lake adds a note of peace and beauty to the place."
-      },
-      {
-        "name": "Andrei M.",
-        "rating": 4,
-        "date": "2026-05-01",
-        "text": "A beautiful and well-maintained park. Ideal for evening or morning walks. I warmly recommend it to everyone visiting Chișinău."
-      },
-      {
-        "name": "Elena K.",
-        "rating": 5,
-        "date": "2026-02-15",
-        "text": "Being a nature lover, I was deeply impressed by the diversity of flowers and roses in this park. A true corner of paradise in the middle of the city."
-      },
-      {
-        "name": "Vasile T.",
-        "rating": 5,
-        "date": "2025-10-22",
-        "text": "Excellent place for family walks. The alleys are well maintained, and the atmosphere is very relaxing. I visit it every weekend."
-      },
-      {
-        "name": "Oxana R.",
-        "rating": 5,
-        "date": "2025-08-09",
-        "text": "Compared to the hustle and bustle of the center, this park offers a quiet refuge. The feeling of peace and abundant greenery makes it one of my favorite places."
-      }
-    ]
-  },
-  "mapSection": {
-    "title": "Map Location",
-    "subtitle": "Strada Valea Trandafirilor, Chișinău, Moldova",
-    "openMaps": "View on Google Maps"
-  },
+      "title": "How to Get to Rose Valley Park (Chișinău)",
+      "fromCenter": "From Chișinău City Center",
+      "fromCenterDesc": "The park is within accessible walking distance from the city center.",
+      "fromStation": "From Bus Station / Central Train Station",
+      "fromStationDesc": "Accessible by local public transport, with stops nearby.",
+      "fromAirport": "From Chișinău International Airport",
+      "fromAirportDesc": "From Chișinău International Airport, you can take a taxi or public transport to the city center.",
+      "publicTransport": "Public Transport",
+      "publicTransportDesc": "Well connected by Chișinău public transport network, with stops nearby.",
+      "walking": "Walking",
+      "walkingDesc": "Accessible on foot from multiple areas of the city, being centrally located.",
+      "driving": "Driving",
+      "drivingDesc": "Accessible by car, with parking options nearby."
+    },
+    "route": {
+      "title": "Recommended Route — Rose Valley Park",
+      "overview": "Take a leisurely stroll through the park and surroundings.",
+      "steps": [
+        "Start at the main entrance of the park (Strada Valea Trandafirilor)",
+        "Admire Valea Trandafirilor Lake and the waterscape",
+        "Walk along the picturesque alleys through rose plantations and century-old trees",
+        "Stop at the picnic areas for relaxation and refreshments",
+        "Enjoy views of the vegetation, lake, and Bâc River"
+      ]
+    },
+    "photoSpots": {
+      "title": "Top Photo Spots — Rose Valley Park",
+      "spots": [
+        {
+          "title": "Valea Trandafirilor Lake",
+          "description": "The picturesque lake in the middle of the park offers excellent landscape photography opportunities, especially during sunrise or sunset.",
+          "location": "Center of the park",
+          "image": "/gallery/rose-valley-park%20(1).jpg"
+        },
+        {
+          "title": "Rose Alleys",
+          "description": "Alleys bordered by blooming roses offer a perfect frame for spring and summer photography.",
+          "location": "Throughout the park",
+          "image": "/gallery/rose-valley-park%20(2).jpg"
+        },
+        {
+          "title": "Picnic Areas",
+          "description": "The landscaped picnic areas offer a relaxing frame for group photos or portraits.",
+          "location": "Inside the park",
+          "image": "/gallery/rose-valley-park%20(3).jpg"
+        },
+        {
+          "title": "Vegetation Viewpoint",
+          "description": "The abundant vegetation and old trees create a perfect natural frame for nature photos.",
+          "location": "Throughout the park",
+          "image": "/gallery/rose-valley-park%20(4).jpg"
+        }
+      ]
+    },
+    "hotels": {
+      "title": "Accommodation Guide — Rose Valley Park Area, Chișinău",
+      "hotels": [
+        {
+          "name": "Chișinău Center Area",
+          "desc": "The central area of Chișinău offers easy access to Rose Valley Park, with numerous hotels, restaurants, and shops nearby.",
+          "price": "Recommended"
+        },
+        {
+          "name": "Buiucani Area",
+          "desc": "A quiet and picturesque neighborhood, located near the park, ideal for those seeking peace and fresh air.",
+          "price": "Recommended"
+        },
+        {
+          "name": "Riscani Area",
+          "desc": "Located near the park, this area offers diverse accommodation options, from budget hotels to premium apartments.",
+          "price": "Recommended"
+        },
+        {
+          "name": "Center Area (Great National Assembly Square)",
+          "desc": "The heart of the capital, close to main tourist attractions and within accessible walking distance to Rose Valley Park.",
+          "price": "Recommended"
+        }
+      ]
+    },
+    "gallery": {
+      "title": "Photo Gallery — Rose Valley Park",
+      "subtitle": "Scenic Views of Rose Valley Park (Chișinău)",
+      "captions": [
+        "Lake view (Valea Trandafirilor Lake)",
+        "Blooming roses",
+        "Picturesque alleys",
+        "Picnic areas",
+        "Abundant vegetation",
+        "Summer views",
+        "Autumn foliage",
+        "Winter landscapes",
+        "Spring flowers",
+        "Park benches",
+        "Ornamental trees",
+        "Sunset",
+        "Quiet morning",
+        "Abundant nature",
+        "Diverse flora",
+        "Park landscapes",
+        "Pedestrian alleys",
+        "Panoramic view"
+      ],
+      "viewAll": "View on Google Maps",
+      "showAll": "View All Photos",
+      "showLess": "Show Less"
+    },
+    "reviews": {
+      "title": "Visitor Reviews — Rose Valley Park",
+      "declaration": "Visitor feedback can be viewed via Google Maps.",
+      "moreReviews": "View more reviews on Google Maps",
+      "items": [
+        {
+          "name": "Ion P.",
+          "rating": 5,
+          "date": "2026-04-12",
+          "text": "Absolutely one of the most beautiful parks in Chișinău. I always come here to relax and take walks. It's a wonderful place for family and friends."
+        },
+        {
+          "name": "Maria L.",
+          "rating": 5,
+          "date": "2026-03-28",
+          "text": "Perfect place for picnics and walks. The vegetation is superb, and the lake adds a note of peace and beauty to the place."
+        },
+        {
+          "name": "Andrei M.",
+          "rating": 4,
+          "date": "2026-05-01",
+          "text": "A beautiful and well-maintained park. Ideal for evening or morning walks. I warmly recommend it to everyone visiting Chișinău."
+        },
+        {
+          "name": "Elena K.",
+          "rating": 5,
+          "date": "2026-02-15",
+          "text": "Being a nature lover, I was deeply impressed by the diversity of flowers and roses in this park. A true corner of paradise in the middle of the city."
+        },
+        {
+          "name": "Vasile T.",
+          "rating": 5,
+          "date": "2025-10-22",
+          "text": "Excellent place for family walks. The alleys are well maintained, and the atmosphere is very relaxing. I visit it every weekend."
+        },
+        {
+          "name": "Oxana R.",
+          "rating": 5,
+          "date": "2025-08-09",
+          "text": "Compared to the hustle and bustle of the center, this park offers a quiet refuge. The feeling of peace and abundant greenery makes it one of my favorite places."
+        }
+      ]
+    },
+    "mapSection": {
+      "title": "Map Location — Rose Valley Park (Strada Valea Trandafirilor, Chișinău)",
+      "subtitle": "Strada Valea Trandafirilor, Chișinău, Republic of Moldova",
+      "openMaps": "View on Google Maps",
+      "officialTourismPortal": "For official updates and regional tourism information, visit the Official Tourism Portal of the Republic of Moldova."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions (FAQ) — Rose Valley Park",
+      "items": [
+        {
+          "q": "Where is Rose Valley Park (Parcul „Valea Trandafirilor”) located?",
+          "a": "Rose Valley Park (Parcul „Valea Trandafirilor”) is located at Strada Valea Trandafirilor in Chișinău, Republic of Moldova, near the city center along the Bâc River."
+        },
+        {
+          "q": "Is Rose Valley Park free to visit?",
+          "a": "Yes, Rose Valley Park (Parcul „Valea Trandafirilor”) is a public space and is free to visit year-round, open 24 hours a day."
+        },
+        {
+          "q": "What are the main attractions around Rose Valley Park?",
+          "a": "When visiting Rose Valley Park, visitors can easily explore surrounding landmarks including Valea Trandafirilor Lake, the Great National Assembly Square (Piața Marii Adunări Naționale), Chișinău City Hall, and numerous other attractions in the capital city center."
+        }
+      ]
+    },
   "footer": {
-    "brandName": "Rose Valley Park",
-    "brandSubtitle": "Park · Chișinău",
+    "brandName": "Rose Valley Park (Parcul „Valea Trandafirilor”)",
+    "brandSubtitle": "Park · Chișinău · Republic of Moldova",
     "rights": "© 2026 Rose Valley Park Independent Tourism Research Association · All Rights Reserved.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "cookies": "Cookie Settings",
-    "officialResourcesTitle": "Related Resources & Information",
+    "officialResourcesTitle": "Official Resources & Related Information",
     "officialLinks": {
-      "cultureMinistry": "Ministry of Culture of Moldova",
-      "tourismAgency": "Tourism Agency",
-      "monumentsInspection": "Monuments Inspection",
-      "chisinauCityHall": "Chișinău City Hall",
-      "chisinauProjects": "Chișinău Projects"
+      "cultureMinistry": "Ministry of Culture of the Republic of Moldova",
+      "tourismAgency": "Tourism Agency — Official Portal",
+      "monumentsInspection": "Monuments Inspection of the Republic of Moldova",
+      "chisinauCityHall": "Chișinău City Hall (Municipality)",
+      "chisinauProjects": "Chișinău Projects & Tourism"
     },
-    "disclaimer": "This website is an independent third-party tourism information project. We are not affiliated with the local government or any other official agencies."
+    "disclaimer": "This website is an independent third-party tourism information project. We are not affiliated with the local government or any other official agencies. Information is provided solely for educational and reference purposes."
   },
   "privacy": {
     "title": "Privacy Policy",
@@ -303,7 +355,7 @@
     "sections": [
       {
         "title": "Website Content and Use",
-        "content": "This website provides travel, transportation, and historical information about Rose Valley Park. All content is for reference only. Actual opening hours and ticket information for attractions may change at any time, please refer to official announcements."
+        "content": "This website provides travel, transportation, and historical information about Rose Valley Park (Parcul „Valea Trandafirilor”). All content is for reference only. Actual opening hours and ticket information for attractions may change at any time, please refer to official announcements."
       },
       {
         "title": "Intellectual Property",
@@ -335,7 +387,7 @@
     "saved": "Preferences saved!"
   },
   "officialManagement": {
-    "title": "About Rose Valley Park",
-    "text": "Rose Valley Park (Parcul „Valea Trandafirilor”) is a major urban park in Chișinău, Moldova, being a perfect example of combining nature with urban recreation. The area is jointly managed for ecological protection and daily operations by the Chișinău City Hall and related landscaping and environmental departments."
+    "title": "About Rose Valley Park (Parcul „Valea Trandafirilor”)",
+    "text": "Rose Valley Park (Parcul „Valea Trandafirilor”) is a major urban park in Chișinău, Republic of Moldova, being a perfect example of combining nature with urban recreation. The area is jointly managed for ecological protection and daily operations by the Chișinău City Hall and related landscaping and environmental departments."
   }
 }
