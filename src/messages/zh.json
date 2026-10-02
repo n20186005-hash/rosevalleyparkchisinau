@@ -11,13 +11,21 @@
     "backToHome": "返回首页"
   },
   "hero": {
-    "title": "玫瑰谷公园 (基希讷乌)",
-    "subtitle": "Parcul „Valea Trandafirilor” · 公园 · 基希讷乌",
+    "title": "玫瑰谷公园 基希讷乌",
+    "subtitle": "湖泊 · 音乐喷泉 · 免费开放 · 全天24小时",
     "rating": "4.7",
-    "reviewCount": "19,370 条评价",
+    "reviewCount": "19,454 条评价",
     "type": "公园",
     "openMaps": "在Google地图上查看位置",
-    "mapsLink": "https://maps.app.goo.gl/ESqwpkmxEvqJTDvm7"
+    "mapsLink": "https://maps.app.goo.gl/ESqwpkmxEvqJTDvm7",
+    "seePhotos": "查看照片",
+    "chips": [
+      "免费开放",
+      "全天24小时",
+      "湖泊",
+      "音乐喷泉",
+      "摩天轮"
+    ]
   },
   "breadcrumbs": {
     "label": "地理归属层级（面包屑）",
@@ -31,7 +39,7 @@
   "intro": {
     "title": "关于玫瑰谷公园（Parcul „Valea Trandafirilor” / Rose Valley Park）",
     "equivalenceStatement": "欢迎访问<strong>玫瑰谷公园</strong>，其官方登记名称为<strong>Parcul „Valea Trandafirilor”</strong>，在国际旅游语境中通常被称为<strong>Rose Valley Park</strong>——本域名 rosevalleyparkchisinau.com 的语义核心即指向此实体。公园坐落于<strong>摩尔多瓦共和国</strong>·<strong>基希讷乌直辖市</strong>·<strong>基希讷乌</strong>市的中心地带，是访问摩尔多瓦首都的旅客必经的核心旅游枢纽与生态休闲节点。",
-    "description": "玫瑰谷公园（Parcul „Valea Trandafirilor”，Rose Valley Park）是摩尔多瓦基希讷乌最美丽、最知名的休闲区域之一。公园位于贝克河（Bâc River）沿岸，提供轻松的氛围，非常适合散步、野餐和户外活动。这里是当地人和游客都喜爱的场所。",
+    "description": "玫瑰谷公园（Parcul Valea Trandafirilor，Rose Valley Park）位于摩尔多瓦基希讷乌市 Botanica 区，是一座占地 145 公顷的城市公园。公园始建于 1968 年，围绕约 9 公顷的玫瑰谷湖群而建，设有音乐喷泉、游乐园与摩天轮、散步步道、运动场以及切尔诺贝利遇难者纪念碑。公园全天 24 小时免费开放。",
     "visitGuide": {
       "title": "游览建议（Visit Tips）",
       "items": [
@@ -62,45 +70,55 @@
           "desc": "基希讷乌市中心广场，周边分布历史建筑、重大公共活动场所。"
         }
       ]
-    }
+    },
+    "quickLinks": [
+      { "label": "玫瑰谷公园照片", "href": "/photos" },
+      { "label": "音乐喷泉", "href": "/fountain" },
+      { "label": "游乐园与摩天轮", "href": "/amusement" }
+    ]
   },
   "knowledge": {
-    "title": "关于玫瑰谷公园 — 背景、脉络与意义",
+    "title": "关于玫瑰谷公园 — 位置、历史与玩法",
     "sections": [
       {
         "id": "about",
-        "title": "关于玫瑰谷公园（About Rose Valley Park）",
-        "content": "玫瑰谷公园（Parcul „Valea Trandafirilor” / Rose Valley Park）是摩尔多瓦首都规模最大、访问量最高的城市绿地空间，嵌入基希讷乌中心地带、沿贝克河（Bâc River）呈带状延伸。它既是生物多样性的城市实验室，也是本地社区日常休闲与文化生活的核心参照空间。"
-      },
-      {
-        "id": "location",
-        "title": "位置与如何抵达玫瑰谷公园（Location & How to Visit）",
-        "content": "公园位于基希讷乌市中心附近，沿贝克河延展，主入口设于 Strada Valea Trandafirilor。其中心区位支持步行、公共交通与自驾多种抵达方式。园区内规划人行小径、休憩长椅、放松区与风景湖，可提供沉浸式自然体验。"
-      },
-      {
-        "id": "nearby",
-        "title": "玫瑰谷公园周边地标与景点（Landmarks & Attractions Around）",
-        "content": "公园周边分布着多处具有历史与文化意义的地标：园区内的玫瑰谷湖（Valea Trandafirilor Lake）、大国民议会广场（Piața Marii Adunări Naționale）、基希讷乌市政厅、主降生大教堂（Nativity Cathedral / Catedrala Adormirea Maicii Domnului），以及老城区众多历史建筑。"
+        "title": "关于玫瑰谷公园",
+        "content": "玫瑰谷公园（Parcul Valea Trandafirilor / Rose Valley Park）位于摩尔多瓦基希讷乌市 Botanica 区，占地约 145 公顷。公园始建于 1968 年，围绕约 9 公顷的玫瑰谷湖群而建。其名称来自昔日大面积种植的玫瑰花圃，以及当地人用玫瑰花瓣制作果酱的传统。如今它是摩尔多瓦首都访问量最高的城市绿地之一。"
       },
       {
         "id": "history",
-        "title": "玫瑰谷公园的历史与意义（History & Significance）",
-        "content": "玫瑰谷公园始建于20世纪，迅速成长为基希讷乌主要的休闲旅游吸引物之一。名称源自园区内大面积系统化种植的玫瑰园，使这片区域真正成为花卉的天堂。数十年间，公园持续承办文化活动、节庆与户外活动，已成为首都社区生活向心力的象征。"
+        "title": "玫瑰谷的历史",
+        "content": "公园于 1968 年建成，很快成为基希讷乌市民最喜爱的休闲去处。「玫瑰谷」之名源于这里曾经遍植的玫瑰园，以及用玫瑰花瓣制果酱的本地风俗。几十年来，公园承办过文化节、露天音乐会和社区活动，已成为基希讷乌城市生活的象征之一。"
       },
       {
-        "id": "culture",
-        "title": "文化意义与社会角色（Cultural Significance & Social Role）",
-        "content": "作为摩尔多瓦首都最受欢迎的休闲场所之一，公园经常举办文化活动、节日和户外活动，是当地社区重要的聚会点。"
+        "id": "lakes",
+        "title": "湖泊与水景",
+        "content": "玫瑰谷湖群占地约 9 公顷，是公园的视觉中心。游客可以沿湖岸散步，夏季租用脚踏船，并观赏栖息的水鸟。日出与日落时分的湖面是公园内最受欢迎的摄影场景。"
       },
       {
-        "id": "biodiversity",
-        "title": "生态、植物与动物（Ecology, Flora & Fauna）",
-        "content": "公园拥有令人印象深刻的植物种类，包括众多玫瑰品种、观赏树木和野生植物。许多鸟类在此栖息，使其成为城市生物多样性的重要避难所。"
+        "id": "fountain",
+        "title": "音乐喷泉",
+        "content": "音乐喷泉位于 Decebal 大道入口附近，重建后由几何形喷池、数十组水柱、音乐和彩色灯光组成。傍晚的灯光秀是家庭和情侣的热门去处，也是 Valea Trandafirilor 最常被拍照的地点之一。详情请参阅音乐喷泉专页。"
       },
       {
-        "id": "facilities",
-        "title": "游乐与运动设施（Recreation & Sports Facilities）",
-        "content": "公园内设有多个现代化的儿童游乐场、户外健身器材和运动场地。游客还可以找到几个咖啡馆和餐馆，提供摩尔多瓦传统美食和各类饮品，让您在探索大自然之余享受便捷的服务。"
+        "id": "amusement",
+        "title": "游乐园与摩天轮",
+        "content": "玫瑰谷公园内有一座小型游乐园，设有儿童和家庭游乐设施。这里的摩天轮高约 20 米，据说是基希讷乌唯一的一座摩天轮，可俯瞰湖泊与周边绿地。周末和温暖夜晚最为热闹。"
+      },
+      {
+        "id": "memorial",
+        "title": "切尔诺贝利遇难者纪念碑",
+        "content": "公园内立有一座纪念 1986 年切尔诺贝利核事故遇难者的雕塑纪念碑。这座庄重的石质纪念碑是重要的历史文化节点，也为游览增添了历史厚度。"
+      },
+      {
+        "id": "things",
+        "title": "可做的事",
+        "content": "热门活动包括在林荫小径散步或骑行、草坪野餐、夏季湖上脚踏船、使用运动场和儿童游乐场、日落时分拍摄音乐喷泉、乘坐摩天轮。公园全天 24 小时免费开放。"
+      },
+      {
+        "id": "getting",
+        "title": "如何到达与入口",
+        "content": "公园主地址为 Strada Valea Trandafirilor, Chișinău。可从市中心步行前往，也可乘坐 Decebal 大道沿线的无轨电车/公交车，或自驾并在附近停车。主要入口包括 Decebal 大道入口（靠近音乐喷泉）和 Strada Valea Trandafirilor 入口。"
       }
     ]
   },
@@ -115,11 +133,12 @@
     "city": "城市 / 行政辖区",
     "cityValue": "基希讷乌（Chișinău / 基希讷乌直辖市）",
     "googleRating": "谷歌评分",
-    "googleRatingValue": "4.7 (19,370 条评价)",
+    "googleRatingValue": "4.7 (19,454 条评价)",
     "address": "实体地址",
     "addressValue": "Strada Valea Trandafirilor, Chișinău, 摩尔多瓦共和国（Republic of Moldova）",
     "plusCode": "Plus Code",
-    "plusCodeValue": "2V33+37 Chișinău, 摩尔多瓦共和国"
+    "plusCodeValue": "2V33+37 Chișinău, 摩尔多瓦共和国",
+    "updated": "更新于：2026年10月"
   },
   "hours": {
     "title": "开放时间（Visiting Hours）",
@@ -174,25 +193,25 @@
         "title": "玫瑰谷湖（Valea Trandafirilor Lake）",
         "description": "公园中央的风景湖提供绝佳的风景摄影机会，尤其是在日出或日落时分。",
         "location": "公园中央",
-        "image": "/gallery/rose-valley-park%20(1).jpg"
+        "image": "/gallery/rose-valley-park-1.jpg"
       },
       {
-        "title": "玫瑰小径（Rose Alleys）",
-        "description": "两旁盛开玫瑰的小径为春夏摄影提供了完美的框架。",
-        "location": "整个公园",
-        "image": "/gallery/rose-valley-park%20(2).jpg"
+        "title": "音乐喷泉",
+        "description": "几何形喷池与多组水柱在黄昏或晚间灯光秀时最容易拍出氛围感照片。",
+        "location": "Decebal 大道入口",
+        "image": "/gallery/rose-valley-park-7.jpg"
       },
       {
-        "title": "野餐区（Picnic Areas）",
-        "description": "景观优美的野餐区为团体照或肖像照提供了轻松的框架。",
-        "location": "公园内",
-        "image": "/gallery/rose-valley-park%20(3).jpg"
+        "title": "摩天轮",
+        "description": "被树木环绕的摩天轮在晴天能拍出色彩斑斓的游乐园画面，是公园内最上镜的设施之一。",
+        "location": "游乐区",
+        "image": "/gallery/rose-valley-park-8.jpg"
       },
       {
-        "title": "植被观景点（Vegetation Viewpoint）",
-        "description": "丰富的植被和古树为自然照片创造了完美的自然框架。",
-        "location": "整个公园",
-        "image": "/gallery/rose-valley-park%20(4).jpg"
+        "title": "秋季湖景",
+        "description": "金色秋叶倒映湖面，是玫瑰谷公园的经典画面，从湖东岸拍摄效果最佳。",
+        "location": "湖东岸",
+        "image": "/gallery/rose-valley-park-6.jpg"
       }
     ]
   },
@@ -225,24 +244,24 @@
     "title": "照片画廊 — 玫瑰谷公园",
     "subtitle": "玫瑰谷公园（基希讷乌）美景概览",
     "captions": [
-      "湖景（玫瑰谷湖 / Valea Trandafirilor Lake）",
-      "盛开的玫瑰",
-      "风景小径",
-      "野餐区",
-      "丰富的植被",
-      "夏日景色",
-      "秋日落叶",
-      "冬日雪景",
-      "春花",
-      "公园长椅",
-      "观赏树木",
-      "日落",
-      "宁静清晨",
-      "丰富自然",
-      "多样植物",
-      "公园景观",
-      "人行小径",
-      "全景视野"
+      "玫瑰谷湖日景",
+      "公园与湖泊的航拍日落",
+      "日落时分的湖面与小船",
+      "多云天空下的湖泊",
+      "湖上色彩缤纷的脚踏船",
+      "秋季湖景与水鸟",
+      "音乐喷泉广场",
+      "摩天轮与游乐摊位",
+      "游乐园旋转木马",
+      "飞椅游乐设施",
+      "切尔诺贝利遇难者纪念碑雕塑",
+      "户外运动场",
+      "秋季长椅与树木",
+      "夜晚的木板步道",
+      "冬季结冰的湖面",
+      "积雪覆盖的吊桥",
+      "冬季历史石建筑",
+      "Vatra Veche 木制入口"
     ],
     "viewAll": "在Google地图上查看位置",
     "showAll": "显示完整照片",
@@ -302,15 +321,27 @@
     "items": [
       {
         "q": "玫瑰谷公园（Rose Valley Park）位于哪里？",
-        "a": "玫瑰谷公园（Parcul „Valea Trandafirilor”，Rose Valley Park）位于摩尔多瓦共和国基希讷乌市的 Strada Valea Trandafirilor，靠近市中心，沿贝克河（Bâc River）延伸。"
+        "a": "玫瑰谷公园（Parcul Valea Trandafirilor，Rose Valley Park）位于摩尔多瓦共和国基希讷乌市 Botanica 区的 Strada Valea Trandafirilor，靠近市中心，沿贝克河（Bâc River）延伸。可步行、乘公交或自驾抵达。"
       },
       {
         "q": "玫瑰谷公园是否免费开放？",
-        "a": "是的，玫瑰谷公园（Parcul „Valea Trandafirilor”，Rose Valley Park）属于公共空间，全年免费开放，全天24小时可进入。"
+        "a": "是的，玫瑰谷公园属于公共空间，全年免费开放，全天24小时可进入。摩天轮、脚踏船等个别项目可能单独收费。"
       },
       {
-        "q": "玫瑰谷公园周边有哪些主要景点？",
-        "a": "游览玫瑰谷公园（Rose Valley Park）时，游客可轻松前往周边的玫瑰谷湖（Valea Trandafirilor Lake）、大国民议会广场（Piața Marii Adunări Naționale / Great National Assembly Square）、基希讷乌市政厅以及首都中心区的众多其他景点。"
+        "q": "玫瑰谷公园内有哪些主要景点？",
+        "a": "主要景点包括玫瑰谷湖、Decebal 大道附近的音乐喷泉、拥有基希讷乌唯一摩天轮的游乐园、切尔诺贝利遇难者纪念碑、林荫步道、运动场以及野餐区。"
+      },
+      {
+        "q": "音乐喷泉在哪里？晚上有灯光秀吗？",
+        "a": "音乐喷泉位于 Decebal 大道入口附近。傍晚会有音乐、彩色灯光与水柱配合的灯光秀，春、夏及早秋最为常见。具体开放时间可能变动，建议出发前查看市政项目页面。"
+      },
+      {
+        "q": "玫瑰谷公园有摩天轮吗？",
+        "a": "有。公园内的摩天轮高约 20 米，据说是基希讷乌唯一的摩天轮，可俯瞰湖面与周围绿地，是家庭周末的热门选择。"
+      },
+      {
+        "q": "可以在玫瑰谷公园拍照吗？",
+        "a": "可以，整个公园均允许拍照。最受欢迎的拍照点包括日出或日落时的湖面、夜晚的音乐喷泉、摩天轮区域、切尔诺贝利纪念碑雕塑，以及秋季湖边的红叶。"
       }
     ]
   },
@@ -385,6 +416,82 @@
     },
     "save": "保存设置",
     "saved": "设置已保存！"
+  },
+  "fountain": {
+    "metaTitle": "玫瑰谷音乐喷泉 基希讷乌 – 喷泉游览指南",
+    "metaDescription": "了解基希讷乌玫瑰谷公园的音乐喷泉：位于 Decebal 大道入口附近，晚间灯光秀、彩色喷泉、照片与如何从湖边前往。2026年10月更新。",
+    "title": "玫瑰谷公园音乐喷泉",
+    "subtitle": "Valea Trandafirilor 的彩色灯光、音乐与水柱",
+    "lead": "玫瑰谷公园（Parcul Valea Trandafirilor）内的音乐喷泉位于 Decebal 大道入口附近。喷泉重建后由几何喷池、数十组水柱、音乐和彩色灯光组成，是家庭和情侣傍晚的热门去处，也是 Valea Trandafirilor 最常被拍照的地点之一。",
+    "locationTitle": "喷泉在哪里？",
+    "locationText": "喷泉靠近玫瑰谷湖的西侧、Decebal 大道入口。喷池周围是铺设好的广场和长椅，可从四周步道轻松观赏。",
+    "showTitle": "灯光秀与音乐",
+    "showText": "傍晚时分，喷泉会上演音乐灯光秀，水柱随音乐律动并由彩色灯光照亮，春、夏及早秋最为常见。具体场次可能变动，建议出发前查看市政项目页面。",
+    "visitTitle": "游览建议",
+    "visitText": "建议在日落前到达，先欣赏日光下的喷泉，再等待晚间灯光秀。喷泉区域免费开放，可与湖边漫步和附近摩天轮一并游览。",
+    "photoAlt": "基希讷乌玫瑰谷公园的音乐喷泉，摩尔多瓦",
+    "faq": [
+      {
+        "q": "玫瑰谷音乐喷泉在哪里？",
+        "a": "喷泉位于玫瑰谷公园 Decebal 大道入口附近，靠近湖西侧。"
+      },
+      {
+        "q": "喷泉晚上有灯光秀吗？",
+        "a": "有。晚间会上演音乐灯光秀，水柱配合音乐并由彩色灯光照亮，温暖季节最为常见。"
+      },
+      {
+        "q": "观看喷泉需要收费吗？",
+        "a": "不需要。观看喷泉免费，公园本身也全天免费开放。"
+      }
+    ]
+  },
+  "photos": {
+    "metaTitle": "玫瑰谷公园照片 – 摩尔多瓦基希讷乌",
+    "metaDescription": "浏览玫瑰谷公园照片：湖泊、音乐喷泉、摩天轮、秋叶、冬景以及基希讷乌 Valea Trandafirilor 的更多画面。",
+    "title": "玫瑰谷公园照片",
+    "subtitle": "Valea Trandafirilor 湖泊、喷泉、摩天轮与四季景观",
+    "lead": "一组关于基希讷乌玫瑰谷公园（Parcul Valea Trandafirilor / Rose Valley Park）的视觉指南。每张照片都标注了场景、季节与所在位置。"
+  },
+  "amusement": {
+    "metaTitle": "玫瑰谷公园游乐园与摩天轮 – 基希讷乌",
+    "metaDescription": "探索基希讷乌玫瑰谷公园的游乐园：游乐设施、基希讷乌唯一的摩天轮、湖景、运营提示，以及如何与喷泉和湖边一并游览。",
+    "title": "玫瑰谷公园游乐园与摩天轮",
+    "subtitle": "亲子游乐设施与基希讷乌唯一的摩天轮",
+    "lead": "玫瑰谷公园内的游乐区设有儿童与家庭游乐设施。这里的摩天轮高约 20 米，据说是基希讷乌唯一的摩天轮，可俯瞰玫瑰谷湖与周围绿地。",
+    "ridesTitle": "游乐设施",
+    "ridesText": "游乐区包括摩天轮、旋转木马、飞椅以及若干小型儿童设施。周末和温暖夜晚最为热闹，许多本地家庭来此散步、游玩和小吃。",
+    "wheelTitle": "摩天轮景观",
+    "wheelText": "摩天轮高约 20 米，是公园的制高点。缓慢旋转一周可俯瞰湖面、音乐喷泉广场以及周边住宅区。",
+    "tipsTitle": "实用提示",
+    "tipsText": "各项游乐设施通常单独购票，一般从上午晚些时候运营至傍晚，温暖季节营业时间更长。多数项目接受现金。游乐区紧邻湖边，距离 Decebal 大道音乐喷泉仅数分钟步行。",
+    "faq": [
+      {
+        "q": "玫瑰谷公园有摩天轮吗？",
+        "a": "有。公园内的摩天轮高约 20 米，据说是基希讷乌唯一的摩天轮，可俯瞰湖面与周围绿地。"
+      },
+      {
+        "q": "游乐园有哪些设施？",
+        "a": "游乐区包括摩天轮、旋转木马、飞椅和若干小型儿童设施，通常在现场购票。"
+      },
+      {
+        "q": "游乐园每天都开放吗？",
+        "a": "公园区域全天开放，但单个游乐设施按季节运营，通常从上午晚些时候到傍晚，春夏季营业时间更长。"
+      }
+    ]
+  },
+  "subpageNav": {
+    "fountain": [
+      { "href": "/photos", "label": "玫瑰谷公园照片" },
+      { "href": "/amusement", "label": "游乐园与摩天轮" }
+    ],
+    "photos": [
+      { "href": "/fountain", "label": "音乐喷泉" },
+      { "href": "/amusement", "label": "游乐园与摩天轮" }
+    ],
+    "amusement": [
+      { "href": "/photos", "label": "玫瑰谷公园照片" },
+      { "href": "/fountain", "label": "音乐喷泉" }
+    ]
   },
   "officialManagement": {
     "title": "关于玫瑰谷公园（About Rose Valley Park / Parcul „Valea Trandafirilor”）",

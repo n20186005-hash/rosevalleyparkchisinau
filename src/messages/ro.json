@@ -11,13 +11,21 @@
     "backToHome": "Înapoi la pagina principală"
   },
   "hero": {
-    "title": "Parcul „Valea Trandafirilor” (Chișinău)",
-    "subtitle": "Rose Valley Park · Parc · Chișinău",
+    "title": "Parcul Valea Trandafirilor Chișinău",
+    "subtitle": "Lac · Havuz Muzical · Intrare Gratuită · 24h",
     "rating": "4.7",
-    "reviewCount": "19.370 recenzii",
+    "reviewCount": "19.454 recenzii",
     "type": "Parc",
     "openMaps": "Vezi pe Google Maps",
-    "mapsLink": "https://maps.app.goo.gl/ESqwpkmxEvqJTDvm7"
+    "mapsLink": "https://maps.app.goo.gl/ESqwpkmxEvqJTDvm7",
+    "seePhotos": "Vezi poze",
+    "chips": [
+      "Intrare gratuită",
+      "Deschis 24h",
+      "Lac",
+      "Havuz muzical",
+      "Roată panoramică"
+    ]
   },
   "breadcrumbs": {
     "label": "Ierarhie geografică",
@@ -31,7 +39,7 @@
   "intro": {
     "title": "Despre Parcul „Valea Trandafirilor” (Rose Valley Park)",
     "equivalenceStatement": "Bine ați venit la <strong>Parcul „Valea Trandafirilor”</strong>, recunoscut pe scară largă drept <strong>Rose Valley Park</strong> — atracția centrală a cărei denumire este sinunimă cu identitatea brandului site-ului. Situat în inima <strong>Chișinăului</strong>, municipiul <strong>Chișinău</strong>, <strong>Republica Moldova</strong>, această destinație servește drept nod principal pentru turiștii care vizitează regiunea.",
-    "description": "Parcul „Valea Trandafirilor” (Rose Valley Park) este una dintre cele mai frumoase și cunoscute zone de agrement din Chișinău, Republica Moldova. Situat pe malul râului Bâc, parcul oferă o atmosferă relaxantă, fiind perfect pentru plimbări, picnicuri și activități în aer liber. Este un loc favorit atât pentru localnici, cât și pentru turiști.",
+    "description": "Parcul „Valea Trandafirilor” (Rose Valley Park) este un parc urban de 145 de hectare situat în sectorul Botanica al Chișinăului, Republica Moldova. Amenajat în 1968, în jurul lacurilor Valea Trandafirilor (circa 9 hectare de apă), parcul găzduiește havuzul muzical, un parc de distracții cu roată panoramică, alei pentru plimbare, terenuri sportive și Memorialul Victimelor Cernobîlului. Intrarea este gratuită, iar parcul este deschis non-stop.",
     "visitGuide": {
       "title": "Sfaturi de vizitare",
       "items": [
@@ -62,45 +70,55 @@
           "desc": "Piața centrală a Chișinăului, cu clădiri istorice și evenimente publice importante."
         }
       ]
-    }
+    },
+    "quickLinks": [
+      { "label": "Poze Parcul Valea Trandafirilor", "href": "/photos" },
+      { "label": "Havuzul Valea Trandafirilor", "href": "/fountain" },
+      { "label": "Parcul de distracții & roata panoramică", "href": "/amusement" }
+    ]
   },
   "knowledge": {
-    "title": "Despre Parcul „Valea Trandafirilor” (Rose Valley Park) — Context & Semnificație",
+    "title": "Despre Parcul Valea Trandafirilor — Locație, Istorie & Atracții",
     "sections": [
       {
         "id": "about",
-        "title": "Despre Parcul „Valea Trandafirilor”",
-        "content": "Parcul „Valea Trandafirilor”, cunoscut internațional sub numele de Rose Valley Park, este cea mai extinsă și mai vizitată zonă verde urbană din capitala Moldovei. Integrat în perimetrul central al Chișinăului, pe malul râului Bâc, el constituie un veritabil laborator de biodiversitate și un spațiu de referință pentru comunitatea locală."
-      },
-      {
-        "id": "location",
-        "title": "Locație & Cum să vizitați Rose Valley Park în Chișinău",
-        "content": "Parcul este situat în apropierea centrului Chișinăului și se întinde de-a lungul malului râului Bâc, la adresa Strada Valea Trandafirilor. Locația sa centrală permite acces ușor pe jos, cu transportul public sau cu autovehiculul personal. Amenajarea include alei pietonale, bănci, zone de relaxare și un lac pitoresc unde vizitatorii se pot relaxa și bucura de natură."
-      },
-      {
-        "id": "nearby",
-        "title": "Repere și atracții din jurul Rose Valley Park",
-        "content": "În imediata vecinătate a parcului se găsesc mai multe repere de interes turistic și cultural: Lacul Valea Trandafirilor (în interiorul perimetrului), Piața Marii Adunări Naționale, Primăria Chișinăului, Catedrala Adormirea Maicii Domnului, precum și numeroase clădiri istorice din centrul vechi al capitalei."
+        "title": "Despre Parcul Valea Trandafirilor",
+        "content": "Parcul „Valea Trandafirilor” (Rose Valley Park) este un parc urban de 145 de hectare situat în sectorul Botanica al Chișinăului, Republica Moldova. Amenajat în 1968, în jurul lacurilor Valea Trandafirilor (circa 9 hectare de apă), parcul își trage numele de culturile de trandafiri și de tradiția locală de a prepara dulceață din petale de trandafir. Astăzi este unul dintre cele mai vizitate spații verzi ale capitalei."
       },
       {
         "id": "history",
-        "title": "Istorie și semnificație a Parcului „Valea Trandafirilor”",
-        "content": "Parcul „Valea Trandafirilor” a fost înființat în secolul al XX-lea și a devenit rapid una dintre principalele atracții recreative din Chișinău. Numele său provine de la culturile bogate de trandafiri care au fost plantați aici, transformând zona într-un adevărat paradis floral. De-a lungul deceniilor, parcul a găzduit evenimente culturale, festivaluri și activități în aer liber, devenind un simbol al vieții comunitare din capitală."
+        "title": "Istoria Văii Trandafirilor",
+        "content": "Parcul a fost amenajat în 1968 și a devenit rapid o destinație de agrement preferată de chișinăuieni. Numele „Valea Trandafirilor” provine din grădinile extinse de trandafiri care au existat aici, precum și din obiceiul local de a confecționa dulceață din petale de trandafir. De-a lungul deceniilor, parcul a găzduit festivaluri, concerte în aer liber și evenimente comunitare."
       },
       {
-        "id": "culture",
-        "title": "Semnificație culturală & Rol social",
-        "content": "Fiind unul dintre cele mai populare locuri de agrement din capitala Moldovei, parcul găzduiește adesea evenimente culturale, festivaluri și activități în aer liber, fiind un punct de întâlnire important pentru comunitatea locală."
+        "id": "lakes",
+        "title": "Lacuri și elemente de apă",
+        "content": "Sistemul lacustru Valea Trandafirilor ocupă aproximativ 9 hectare în interiorul parcului. Vizitatorii pot plimba pe mal, închiria bărci cu padale vara și observa păsările din zonă. Lacul este elementul central de interes vizual al parcului și locul preferat pentru fotografii la apus."
       },
       {
-        "id": "biodiversity",
-        "title": "Ecologie, floră și faună",
-        "content": "Parcul găzduiește o varietate impresionantă de specii de plante, inclusiv numeroase soiuri de trandafiri, arbori ornamentali și floră spontană. Aici își găsesc adăpost numeroase specii de păsări, fiind un refugiu urban important pentru biodiversitate."
+        "id": "fountain",
+        "title": "Havuzul muzical din Parcul Valea Trandafirilor",
+        "content": "Lângă intrarea de pe bulevardul Decebal se află havuzul muzical reconstruit al parcului, cu jeturi dispuse într-un bazin geometric, iluminat și sincronizat cu muzică seara. Este o destinație populară pentru familii și unul dintre cele mai fotografiate locuri din Valea Trandafirilor. Vedeți pagina Havuzul Valea Trandafirilor pentru locație, program și cum să ajungeți de la lac."
       },
       {
-        "id": "facilities",
-        "title": "Facilități de recreere și sport",
-        "content": "Parcul dispune de mai multe locuri de joacă moderne pentru copii, echipamente de fitness în aer liber și terenuri de sport. Vizitatorii pot găsi, de asemenea, mai multe cafenele și restaurante care oferă bucătărie tradițională moldovenească și diverse băuturi, permițându-vă să vă bucurați de servicii convenabile în timp ce explorați natura."
+        "id": "amusement",
+        "title": "Parcul de distracții și roata panoramică",
+        "content": "În Parcul Valea Trandafirilor funcționează un parc de distracții cu aparate pentru copii și familii. Roata panoramică — singura din Chișinău, cu o înălțime de aproximativ 20 de metri — oferă o priveliște de ansamblu asupra lacului și a vegetației înconjurătoare. Zona este mai aglomerată în weekend și în serile calde."
+      },
+      {
+        "id": "memorial",
+        "title": "Memorialul Victimelor Cernobîlului",
+        "content": "În interiorul parcului se află o sculptură memorială dedicată victimelor dezastrului nuclear de la Cernobîl din 1986. Monumentul de piatră este un important punct de referință cultural și adaugă o dimensiune istorică vizitei."
+      },
+      {
+        "id": "things",
+        "title": "Ce poți face în parc",
+        "content": "Activitățile preferate includ plimbările și ciclismul pe alei, picnicul pe peluze, închirierea de bărci cu padale pe lac, folosirea terenurilor sportive și a locurilor de joacă, fotografierea havuzului la apus și plimbarea cu roata panoramică. Parcul este deschis non-stop, iar intrarea este gratuită."
+      },
+      {
+        "id": "getting",
+        "title": "Cum ajungi și intrări principale",
+        "content": "Adresa principală este Strada Valea Trandafirilor, Chișinău. Parcul este accesibil pe jos din centrul orașului, cu troleibuzul sau autobuzul pe bulevardul Decebal, sau cu mașina, existând parcări în apropiere. Principalele accese sunt intrarea de pe bulevardul Decebal (lângă havuzul muzical) și intrarea de pe Strada Valea Trandafirilor."
       }
     ]
   },
@@ -115,11 +133,12 @@
     "city": "Oraș / Localitate",
     "cityValue": "Chișinău (Municipiul Chișinău)",
     "googleRating": "Evaluare Google",
-    "googleRatingValue": "4.7 (19.370)",
+    "googleRatingValue": "4.7 (19.454)",
     "address": "Adresa fizică",
     "addressValue": "Strada Valea Trandafirilor, Chișinău, Republica Moldova",
     "plusCode": "Plus Code",
-    "plusCodeValue": "2V33+37 Chișinău, Republica Moldova"
+    "plusCodeValue": "2V33+37 Chișinău, Republica Moldova",
+    "updated": "Ultima actualizare: octombrie 2026"
   },
   "hours": {
     "title": "Program de vizitare",
@@ -174,25 +193,25 @@
         "title": "Lacul Valea Trandafirilor",
         "description": "Lacul pitoresc din mijlocul parcului oferă oportunități excelente pentru fotografii de peisaj, mai ales în timpul răsăritului sau apusului.",
         "location": "Centrul parcului",
-        "image": "/gallery/rose-valley-park%20(1).jpg"
+        "image": "/gallery/rose-valley-park-1.jpg"
       },
       {
-        "title": "Aleile cu trandafiri (Rose Alleys)",
-        "description": "Aleile bordate de trandafiri înfloriți oferă un cadru perfect pentru fotografii de primăvară și vară.",
-        "location": "Prin tot parc",
-        "image": "/gallery/rose-valley-park%20(2).jpg"
+        "title": "Havuzul muzical",
+        "description": "Bazinul geometric cu jeturi de apă se fotografiază cel mai bine la apus sau în timpul spectacolului de lumină de seară.",
+        "location": "Intrarea de pe bulevardul Decebal",
+        "image": "/gallery/rose-valley-park-7.jpg"
       },
       {
-        "title": "Zonele de picnic",
-        "description": "Zonele amenajate pentru picnic oferă un cadru relaxant pentru fotografii de grup sau portrete.",
-        "location": "În parc",
-        "image": "/gallery/rose-valley-park%20(3).jpg"
+        "title": "Roata panoramică",
+        "description": "Roata panoramică încadrată de copaci formează o imagine colorată de parc de distracții, mai ales în zilele însorite.",
+        "location": "Zona de distracții",
+        "image": "/gallery/rose-valley-park-8.jpg"
       },
       {
-        "title": "Priveliștea asupra vegetației",
-        "description": "Vegetația abundentă și copacii bătrâni creează un cadru natural perfect pentru fotografii de natură.",
-        "location": "Întregul parc",
-        "image": "/gallery/rose-valley-park%20(4).jpg"
+        "title": "Lacul de toamnă",
+        "description": "Frunzișul auriu reflectat în lac este imaginea clasică a parcului, cea mai bună priveliște fiind de pe malul estic.",
+        "location": "Malul estic al lacului",
+        "image": "/gallery/rose-valley-park-6.jpg"
       }
     ]
   },
@@ -226,23 +245,23 @@
     "subtitle": "Priveliști din Rose Valley Park (Chișinău)",
     "captions": [
       "Vedere spre lac (Lacul Valea Trandafirilor)",
-      "Trandafiri înfloriți",
-      "Alei pitorești",
-      "Zone de picnic",
-      "Vegetație abundentă",
-      "Priveliști de vară",
-      "Frunziș de toamnă",
-      "Peisaje de iarnă",
-      "Flori de primăvară",
-      "Bănci în parc",
-      "Copaci ornamentali",
-      "Apus de soare",
-      "Dimineață liniștită",
-      "Natură abundentă",
-      "Floră diversă",
-      "Peisaje de parc",
-      "Alei pietonale",
-      "Vedere panoramică"
+      "Apus de soare aerian deasupra parcului și lacului",
+      "Lacul la apus cu bărci cu padale",
+      "Lac sub cer noros",
+      "Bărci colorate cu padale pe lac",
+      "Lac de toamnă cu păsări",
+      "Piațeta havuzului muzical",
+      "Roata panoramică și tarabele de distracții",
+      "Carusel în parcul de distracții",
+      "Balansoar-rotativ",
+      "Sculptura Memorialului Victimelor Cernobîlului",
+      "Teren sportiv în aer liber",
+      "Bănci și copaci de toamnă",
+      "Alee iluminată noaptea",
+      "Lac înghețat iarna",
+      "Pod acoperit de zăpadă",
+      "Clădire de piatră istorică iarna",
+      "Intrarea Vatra Veche din lemn"
     ],
     "viewAll": "Vezi pe Google Maps",
     "showAll": "Vezi toate fotografiile",
@@ -298,19 +317,31 @@
     "officialTourismPortal": "Pentru informații oficiale și actualizări de turism regional, vizitați Portalul Oficial de Turism al Republicii Moldova."
   },
   "faq": {
-    "title": "Întrebări frecvente (FAQ) — Parcul „Valea Trandafirilor”",
+    "title": "Întrebări frecvente (FAQ) — Parcul Valea Trandafirilor",
     "items": [
       {
-        "q": "Unde se află Parcul „Valea Trandafirilor” (Rose Valley Park)?",
-        "a": "Parcul „Valea Trandafirilor” (Rose Valley Park) se află pe Strada Valea Trandafirilor, în Chișinău, Republica Moldova, în apropierea centrului orașului, pe malul râului Bâc."
+        "q": "Unde se află Parcul Valea Trandafirilor (Rose Valley Park)?",
+        "a": "Parcul Valea Trandafirilor se află pe Strada Valea Trandafirilor, în sectorul Botanica al Chișinăului, Republica Moldova, aproape de centrul orașului, pe malul râului Bâc. Este accesibil pe jos, cu transportul public sau cu mașina."
       },
       {
-        "q": "Este gratuită intrarea în Parcul „Valea Trandafirilor”?",
-        "a": "Da, Parcul „Valea Trandafirilor” (Rose Valley Park) este un spațiu public și accesul este gratuit pe tot parcursul anului, 24 de ore din 24."
+        "q": "Este gratuită intrarea în Parcul Valea Trandafirilor?",
+        "a": "Da, Parcul Valea Trandafirilor este un spațiu public cu acces gratuit pe tot parcursul anului, 24 de ore din 24. Anumite atracții individuale, cum ar fi roata panoramică sau bărcile cu padale, pot avea tarif separat."
       },
       {
-        "q": "Care sunt cele mai importante atracții din apropierea Parcului „Valea Trandafirilor”?",
-        "a": "În apropierea Parcului „Valea Trandafirilor” (Rose Valley Park) se găsesc Lacul Valea Trandafirilor, Piața Marii Adunări Naționale, Primăria Chișinăului și numeroase alte atracții turistice din centrul capitalei."
+        "q": "Care sunt principalele atracții din Parcul Valea Trandafirilor?",
+        "a": "Principalele atracții includ Lacul Valea Trandafirilor, havuzul muzical de lângă bulevardul Decebal, parcul de distracții cu singura roată panoramică din Chișinău, Memorialul Victimelor Cernobîlului, aleile pentru plimbare, terenurile sportive și zonele de picnic."
+      },
+      {
+        "q": "Unde este havuzul muzical și când are loc spectacolul cu lumină?",
+        "a": "Havuzul muzical este situat lângă intrarea de pe bulevardul Decebal. Seara funcționează un spectacol cu jeturi de apă sincronizate cu muzică și lumină colorată, mai ales în primăvară, vara și toamna timpurie. Programul poate varia, așa că verificați pagina proiectelor municipale înainte de vizită."
+      },
+      {
+        "q": "Există roată panoramică în Parcul Valea Trandafirilor?",
+        "a": "Da. Parcul are o roată panoramică cu o înălțime de aproximativ 20 de metri, considerată singura din Chișinău. Aceasta oferă o priveliște panoramică asupra lacului și a zonei înconjurătoare."
+      },
+      {
+        "q": "Se pot face fotografii în parc?",
+        "a": "Da, fotografiatul este permis în tot parcul. Cele mai populare locuri sunt lacul la răsărit sau apus, havuzul muzical seara, zona roții panoramice, sculptura memorială Cernobîl și frunzișul de toamnă de pe malul apei."
       }
     ]
   },
@@ -385,6 +416,82 @@
     },
     "save": "Salvează preferințele",
     "saved": "Preferințe salvate!"
+  },
+  "fountain": {
+    "metaTitle": "Havuzul Valea Trandafirilor Chișinău – Ghid havuz muzical",
+    "metaDescription": "Descoperiți havuzul muzical din Parcul Valea Trandafirilor, Chișinău: locație lângă bulevardul Decebal, spectacol de lumini seara, muzică, poze și cum să ajungeți. Actualizat octombrie 2026.",
+    "title": "Havuzul muzical din Parcul Valea Trandafirilor",
+    "subtitle": "Havuz, lumină colorată și jeturi de apă în Valea Trandafirilor",
+    "lead": "Havuzul din Parcul Valea Trandafirilor (Rose Valley Park) este situat lângă intrarea de pe bulevardul Decebal. Reconstruit ca havuz muzical, combină zeci de jeturi de apă cu muzică și lumină colorată seara — unul dintre cele mai fotografiate locuri din parc.",
+    "locationTitle": "Unde se află havuzul?",
+    "locationText": "Havuzul este aproape de intrarea de pe bulevardul Decebal, la partea de vest a lacului Valea Trandafirilor. O piațetă pavată înconjură bazinul, oferind vizibilitate bună de pe băncile și aleile din jur.",
+    "showTitle": "Spectacol cu lumină și muzică",
+    "showText": "Seara, havuzul rulează un program de lumină și muzică. Jeturile sunt sincronizate cu muzică și iluminate în culori, creând un spectacol popular pentru familii și cupluri. Programele sunt mai frecvente în primăvară, vara și toamna timpurie.",
+    "visitTitle": "Sfaturi pentru vizită",
+    "visitText": "Sosiți puțin înainte de apus pentru a vedea havuzul în lumina zilei și rămâneți pentru spectacolul de seară. Zona este gratuită. Combinați vizita cu o plimbare în jurul lacului și o tură cu roata panoramică din apropiere.",
+    "photoAlt": "Havuzul muzical din Parcul Valea Trandafirilor, Chișinău, Republica Moldova",
+    "faq": [
+      {
+        "q": "Unde se află havuzul muzical din Valea Trandafirilor?",
+        "a": "Este situat lângă intrarea de pe bulevardul Decebal a Parcului Valea Trandafirilor, în partea de vest a lacului."
+      },
+      {
+        "q": "Havuzul are spectacol cu lumini?",
+        "a": "Da, havuzul funcționează seara cu un program de lumină și muzică, jeturile fiind sincronizate cu muzică și iluminate colorat, mai ales în lunile calde."
+      },
+      {
+        "q": "Este gratuit să privești havuzul?",
+        "a": "Da, vizionarea havuzului este gratuită. Parcul în sine nu are taxă de intrare și este deschis non-stop."
+      }
+    ]
+  },
+  "photos": {
+    "metaTitle": "Poze Parcul Valea Trandafirilor – Chișinău, Republica Moldova",
+    "metaDescription": "Vedeți poze din Parcul Valea Trandafirilor: lacul, havuzul muzical, roata panoramică, peisaje de toamnă și iarnă, și alte imagini din Chișinău.",
+    "title": "Poze Parcul Valea Trandafirilor",
+    "subtitle": "Lacul Valea Trandafirilor, havuzul, roata panoramică și imagini în anotimpuri",
+    "lead": "Un ghid vizual al Parcului Valea Trandafirilor (Rose Valley Park) din Chișinău. Fiecare fotografie este însoțită de descrierea locului, anotimpului și a punctului principal din parc."
+  },
+  "amusement": {
+    "metaTitle": "Parcul de Distracții și Roata Panoramică Valea Trandafirilor – Chișinău",
+    "metaDescription": "Descoperiți parcul de distracții din Valea Trandafirilor: aparate, singura roată panoramică din Chișinău, priveliști asupra lacului, program și cum să combinați vizita cu havuzul.",
+    "title": "Parcul de Distracții și Roata Panoramică Valea Trandafirilor",
+    "subtitle": "Aparate pentru copii și singura roată panoramică din Chișinău",
+    "lead": "Zona de distracții din Parcul Valea Trandafirilor oferă aparate pentru copii și familii. Roata panoramică — singura din Chișinău — are aproximativ 20 de metri înălțime și oferă o priveliște de ansamblu asupra lacului Valea Trandafirilor.",
+    "ridesTitle": "Aparate și atracții",
+    "ridesText": "Parcul de distracții include o roată panoramică, carusel, balansoar-rotativ și mai multe aparate mai mici pentru copii. Zona este mai aglomerată în weekend și în serile calde, când localnicii vin la plimbare, distracție și gustări.",
+    "wheelTitle": "Priveliște de pe roata panoramică",
+    "wheelText": "Cu o înălțime de aproximativ 20 de metri, roata panoramică este cel mai înalt punct al parcului. O rotație lentă oferă vedere către lac, piațeta havuzului muzical și cartierele rezidențiale înconjurătoare.",
+    "tipsTitle": "Sfaturi practice",
+    "tipsText": "Aparatele se plătesc pe bilet și funcționează de obicei de dimineața târziu până seara, cu program mai lung în sezonul cald. Se acceptă de regulă numerar. Zona de distracții este lângă lac și la scurtă distanță de havuzul muzical de pe bulevardul Decebal.",
+    "faq": [
+      {
+        "q": "Există roată panoramică în Parcul Valea Trandafirilor?",
+        "a": "Da, Parcul Valea Trandafirilor are o roată panoramică de aproximativ 20 de metri înălțime, considerată singura din Chișinău. Aceasta oferă o priveliște panoramică asupra lacului."
+      },
+      {
+        "q": "Ce aparate sunt disponibile?",
+        "a": "Zona de distracții include roată panoramică, carusel, balansoar-rotativ și câteva aparate mai mici pentru copii. Biletele se cumpără de obicei la fața locului."
+      },
+      {
+        "q": "Parcul de distracții este deschis în fiecare zi?",
+        "a": "Zona parcului este deschisă non-stop, dar aparatele individuale funcționează sezonier, de regulă de dimineața târziu până seara, cu program prelungit primăvara și vara."
+      }
+    ]
+  },
+  "subpageNav": {
+    "fountain": [
+      { "href": "/photos", "label": "Poze Parcul Valea Trandafirilor" },
+      { "href": "/amusement", "label": "Parcul de distracții & roata panoramică" }
+    ],
+    "photos": [
+      { "href": "/fountain", "label": "Havuzul Valea Trandafirilor" },
+      { "href": "/amusement", "label": "Parcul de distracții & roata panoramică" }
+    ],
+    "amusement": [
+      { "href": "/photos", "label": "Poze Parcul Valea Trandafirilor" },
+      { "href": "/fountain", "label": "Havuzul Valea Trandafirilor" }
+    ]
   },
   "officialManagement": {
     "title": "Despre Parcul „Valea Trandafirilor” (Rose Valley Park)",

@@ -2,17 +2,12 @@
 
 import { useTranslations, useMessages, useLocale } from 'next-intl';
 import { useState, useCallback } from 'react';
-
-const GALLERY_BASE = '/gallery/rose-valley-park%20';
-
-const photos = Array.from({ length: 18 }, (_, i) => ({
-  src: `${GALLERY_BASE}(${i + 1}).jpg`,
-}));
+import { GALLERY_PHOTOS } from '@/lib/gallery';
 
 const LOCALE_CAPTION_PREFIX: Record<string, string> = {
-  ro: ' — Parcul „Valea Trandafirilor” (Rose Valley Park), Chișinău, Republica Moldova',
-  en: ' — Rose Valley Park (Parcul „Valea Trandafirilor”), Chișinău, Republic of Moldova',
-  zh: ' — 玫瑰谷公园（Parcul „Valea Trandafirilor” / Rose Valley Park），摩尔多瓦共和国基希讷乌',
+  ro: ' — Parcul Valea Trandafirilor (Rose Valley Park), Chișinău, Republica Moldova',
+  en: ' — Rose Valley Park (Parcul Valea Trandafirilor), Chișinău, Republic of Moldova',
+  zh: ' — 玫瑰谷公园（Parcul Valea Trandafirilor / Rose Valley Park），摩尔多瓦共和国基希讷乌',
 };
 
 export default function Gallery() {
@@ -26,9 +21,9 @@ export default function Gallery() {
   const [showAll, setShowAll] = useState(false);
   const captions = (messages?.gallery?.captions || []) as string[];
 
-  const galleryPhotos = photos.map((photo, i) => ({
+  const galleryPhotos = GALLERY_PHOTOS.map((photo, i) => ({
     ...photo,
-    alt: `${captions[i] || `Rose Valley Park scenic view ${i + 1}`}${prefix}`,
+    alt: `${captions[i] || photo.fallbackCaption}${prefix}`,
   }));
 
   const goToPrevious = useCallback(() => {

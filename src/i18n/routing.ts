@@ -9,9 +9,36 @@ export const routing = defineRouting({
   },
   pathnames: {
     '/': '/',
-    '/privacy-policy': '/privacy-policy',
-    '/terms-of-service': '/terms-of-service',
-    '/cookie-settings': '/cookie-settings',
+    '/privacy-policy': {
+      en: '/privacy-policy',
+      ro: '/privacy-policy',
+      zh: '/privacy-policy',
+    },
+    '/terms-of-service': {
+      en: '/terms-of-service',
+      ro: '/terms-of-service',
+      zh: '/terms-of-service',
+    },
+    '/cookie-settings': {
+      en: '/cookie-settings',
+      ro: '/cookie-settings',
+      zh: '/cookie-settings',
+    },
+    '/fountain': {
+      en: '/rose-valley-fountain-chisinau',
+      ro: '/havuz-valea-trandafirilor',
+      zh: '/rose-valley-fountain-chisinau',
+    },
+    '/photos': {
+      en: '/rose-valley-park-photos',
+      ro: '/poze-parcul-valea-trandafirilor',
+      zh: '/rose-valley-park-photos',
+    },
+    '/amusement': {
+      en: '/rose-valley-amusement-park',
+      ro: '/parcul-de-distractii-valea-trandafirilor',
+      zh: '/rose-valley-amusement-park',
+    },
   },
 });
 

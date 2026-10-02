@@ -1,6 +1,7 @@
 'use client';
 
 import { useTranslations, useMessages } from 'next-intl';
+import { Link } from '@/i18n/routing';
 
 export default function Intro() {
   const t = useTranslations('intro');
@@ -11,6 +12,7 @@ export default function Intro() {
   const alsoKnownAsItems: string[] = messages?.intro?.alsoKnownAs?.items || [];
   const breadcrumbItems: string[] = messages?.breadcrumbs?.items || [];
   const landmarks: Array<{ name: string; desc: string }> = messages?.intro?.nearbyCluster?.landmarks || [];
+  const quickLinks: Array<{ label: string; href: string }> = messages?.intro?.quickLinks || [];
 
   return (
     <section className="section-padding">
@@ -152,6 +154,20 @@ export default function Intro() {
             {tOff('text')}
           </div>
         </div>
+
+        {quickLinks.length > 0 && (
+          <div className="mt-10 flex flex-wrap gap-3">
+            {quickLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href as any}
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium border border-gray-300 text-gray-700 hover:bg-gray-50 transition-colors"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );
