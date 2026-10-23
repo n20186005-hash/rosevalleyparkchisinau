@@ -14,8 +14,8 @@ export const SITE = {
   longitude: 28.8532174,
   plusCode: '2V33+37 Chișinău, Republic of Moldova' as const,
   googleRating: '4.7' as const,
-  reviewCount: 19454,
-  reviewCountDisplay: '19,454' as const,
+  reviewCount: 19507,
+  reviewCountDisplay: '19,507' as const,
   lastUpdated: 'October 2026' as const,
   mapsShareUrl: 'https://maps.app.goo.gl/ESqwpkmxEvqJTDvm7' as const,
   mapsEmbedSrc:

@@ -22,23 +22,23 @@ const LOCALE_META: Record<
   }
 > = {
   ro: {
-    title: 'Parcul Valea Trandafirilor Chișinău – Poze, Havuz & Ghid',
+    title: 'Parcul Valea Trandafirilor, Chișinău: hartă, atracții și restaurante',
     description:
-      'Descoperiți Parcul Valea Trandafirilor din Chișinău: lacuri, havuz muzical, parc de distracții, roata panoramică, intrare gratuită, program 24h, hartă și poze. Ghid actualizat octombrie 2026.',
+      'Parcul Valea Trandafirilor din Chișinău: hartă și intrări, havuzul muzical, lacul, roata panoramică, program 24h și restaurantele din jur. Ghid practic actualizat octombrie 2026.',
     ogTitle: 'Parcul Valea Trandafirilor Chișinău',
     ogDescription:
-      'Ghid complet pentru Parcul „Valea Trandafirilor” din Chișinău: havuz, lacuri, poze, locație și informații practice.',
+      'Ghid complet pentru Parcul „Valea Trandafirilor” din Chișinău: hartă, atracții, ce de făcut și restaurantele din apropiere.',
     htmlLang: 'ro',
     ogLocale: 'ro_RO',
     alternateName: 'Parcul „Valea Trandafirilor"',
   },
   en: {
-    title: 'Rose Valley Park Chișinău – Photos, Musical Fountain & Visitor Guide',
+    title: 'Rose Valley Park, Chișinău: Map, Things to Do & Nearby Food',
     description:
-      'Explore Rose Valley Park (Parcul Valea Trandafirilor) in Chișinău: lake, musical fountain, amusement park, Ferris wheel, free entry, 24-hour access, map and photos. Updated October 2026.',
+      'Rose Valley Park (Parcul Valea Trandafirilor) in Chișinău: map and entrances, musical fountain, lake, Ferris wheel, 24-hour access and where to eat nearby. Practical visitor guide updated October 2026.',
     ogTitle: 'Rose Valley Park Chișinău',
     ogDescription:
-      'Visitor guide to Rose Valley Park in Chișinău: musical fountain, lake, photos, location and practical info.',
+      'Visitor guide to Rose Valley Park in Chișinău: map, things to do, musical fountain, lake and nearby restaurants.',
     htmlLang: 'en',
     ogLocale: 'en_US',
     alternateName: 'Rose Valley Park',

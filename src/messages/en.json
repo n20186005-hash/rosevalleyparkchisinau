@@ -14,7 +14,7 @@
     "title": "Rose Valley Park Chișinău",
     "subtitle": "Parcul Valea Trandafirilor · Lake · Musical Fountain · Free Entry · 24h",
     "rating": "4.7",
-    "reviewCount": "19,454 reviews",
+    "reviewCount": "19,507 reviews",
     "type": "Park",
     "openMaps": "View on Google Maps",
     "mapsLink": "https://maps.app.goo.gl/ESqwpkmxEvqJTDvm7",
@@ -133,7 +133,7 @@
     "city": "City / Locality",
     "cityValue": "Chișinău (Chișinău Municipality)",
     "googleRating": "Google Rating",
-    "googleRatingValue": "4.7 (19,454)",
+    "googleRatingValue": "4.7 (19,507)",
     "address": "Street Address",
     "addressValue": "Strada Valea Trandafirilor, Chișinău, Republic of Moldova",
     "plusCode": "Plus Code",
@@ -183,7 +183,7 @@
         "Admire Valea Trandafirilor Lake and the waterscape",
         "Walk along the picturesque alleys through rose plantations and century-old trees",
         "Stop at the picnic areas for relaxation and refreshments",
-        "Enjoy views of the vegetation, lake, and Bâc River"
+        "Enjoy views of the vegetation, the lake and the surrounding Botanica district"
       ]
     },
     "photoSpots": {
@@ -216,27 +216,27 @@
       ]
     },
     "hotels": {
-      "title": "Accommodation Guide — Rose Valley Park Area, Chișinău",
+      "title": "Where to Stay Near Rose Valley Park, Chișinău",
       "hotels": [
         {
-          "name": "Chișinău Center Area",
-          "desc": "The central area of Chișinău offers easy access to Rose Valley Park, with numerous hotels, restaurants, and shops nearby.",
-          "price": "Recommended"
+          "name": "Botanica District (near the park)",
+          "desc": "Staying in Botanica puts you closest to Rose Valley Park. Hotels and apartments along Bulevardul Decebal and Strada Valea Trandafirilor are within walking distance of the park entrances.",
+          "price": "Closest to the park"
         },
         {
-          "name": "Buiucani Area",
-          "desc": "A quiet and picturesque neighborhood, located near the park, ideal for those seeking peace and fresh air.",
-          "price": "Recommended"
+          "name": "Around the Decebal entrance",
+          "desc": "The southwest side of the park, near the musical fountain, has the most dining and transport options and is a practical base for a park-focused visit.",
+          "price": "Practical base"
         },
         {
-          "name": "Riscani Area",
-          "desc": "Located near the park, this area offers diverse accommodation options, from budget hotels to premium apartments.",
-          "price": "Recommended"
+          "name": "Chișinău city centre",
+          "desc": "The central area offers the widest choice of hotels, restaurants and shops. It is a short bus, trolleybus or taxi ride from the park rather than a walk.",
+          "price": "Most choice"
         },
         {
-          "name": "Center Area (Great National Assembly Square)",
-          "desc": "The heart of the capital, close to main tourist attractions and within accessible walking distance to Rose Valley Park.",
-          "price": "Recommended"
+          "name": "Great National Assembly Square area",
+          "desc": "The historic heart of the capital, close to main sights. Plan a short ride to reach Rose Valley Park rather than walking.",
+          "price": "Sightseeing hub"
         }
       ]
     },
@@ -271,6 +271,7 @@
       "title": "Visitor Reviews — Rose Valley Park",
       "declaration": "Visitor feedback can be viewed via Google Maps.",
       "moreReviews": "View more reviews on Google Maps",
+    "ratingNote": "Aggregated Google rating, last verified October 2026. Individual reviews are hosted on Google Maps and are not reprinted here.",
       "items": [
         {
           "name": "Ion P.",
@@ -321,7 +322,7 @@
       "items": [
         {
           "q": "Where is Rose Valley Park (Parcul Valea Trandafirilor) located?",
-          "a": "Rose Valley Park is located at Strada Valea Trandafirilor in Chișinău, Republic of Moldova, in the Botanica District near the city center. It stretches along the Bâc River and is easily reached on foot, by bus or by car."
+          "a": "Rose Valley Park is located at Strada Valea Trandafirilor in Chișinău, Republic of Moldova, in the Botanica District south of the city center. It is easily reached on foot from the surrounding streets, by bus or trolleybus along Bulevardul Decebal, or by car."
         },
         {
           "q": "Is Rose Valley Park free to visit?",
@@ -348,7 +349,7 @@
   "footer": {
     "brandName": "Rose Valley Park (Parcul „Valea Trandafirilor”)",
     "brandSubtitle": "Park · Chișinău · Republic of Moldova",
-    "rights": "© 2026 Rose Valley Park Independent Tourism Research Association · All Rights Reserved.",
+    "rights": "© 2026 Rose Valley Park Visitor Guide — Independent travel information project. All rights reserved.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "cookies": "Cookie Settings",
@@ -429,6 +430,11 @@
     "showText": "In the evening the fountain runs a light-and-music program. Jets are choreographed to music and illuminated by colored lights, creating a popular spectacle for families and couples. Programs are most frequent in spring, summer and early autumn.",
     "visitTitle": "Visiting tips",
     "visitText": "Arrive just before sunset to see the fountain in daylight and stay for the evening light show. The area is free to enter. Combine the visit with a walk around the lake and a ride on the nearby Ferris wheel.",
+    "entranceTitle": "Getting to the fountain",
+    "entranceText": "The musical fountain sits by the Decebal Boulevard entrance, on the western side of Valea Trandafirilor Lake. From central Chișinău, take a trolleybus or bus along Bulevardul Decebal, or walk in from the Botanica side. A paved plaza surrounds the basin; the nearest cafes and restaurants are along Strada Valea Trandafirilor, a short walk away.",
+    "dinnerTitle": "Dinner nearby",
+    "dinnerText": "After the evening show, several restaurants are within walking distance. Mi Piace on Strada Trandafirilor 4 serves Italian-Moldovan dishes, and the MallDova food court on Strada Arborilor 21 (a short taxi or bus ride) offers more variety. Opening hours vary, so it is best to check before you go.",
+    "verifiedNote": "Information last verified October 2026. Fountain show schedules can change, so confirm with local municipal notices before your visit.",
     "photoAlt": "Musical fountain at Rose Valley Park in Chișinău, Moldova",
     "faq": [
       {
@@ -450,7 +456,8 @@
     "metaDescription": "Browse Rose Valley Park photos: Valea Trandafirilor Lake, musical fountain, Ferris wheel, autumn foliage, winter scenes and more in Chișinău, Moldova.",
     "title": "Rose Valley Park Photos",
     "subtitle": "Valea Trandafirilor Lake, fountain, Ferris wheel and seasonal views",
-    "lead": "A visual guide to Rose Valley Park (Parcul Valea Trandafirilor) in Chișinău. Each photo is labelled with the scene, season and the best spot in the park."
+    "lead": "A visual guide to Rose Valley Park (Parcul Valea Trandafirilor) in Chișinău. Each photo is labelled with the scene, season and the best spot in the park.",
+    "verifiedNote": "Information last verified October 2026. Captions describe each scene; the park is free to photograph at any time."
   },
   "amusement": {
     "metaTitle": "Rose Valley Amusement Park & Ferris Wheel – Chișinău",
@@ -464,6 +471,11 @@
     "wheelText": "At roughly 20 meters tall, the Ferris wheel is the highest point in the park. A slow rotation offers views of the lake, the musical fountain plaza and the surrounding residential districts.",
     "tipsTitle": "Practical tips",
     "tipsText": "Rides are paid per ticket and usually operate from late morning until evening. Cash is commonly accepted. The amusement zone is next to the lake and a short walk from the Decebal Boulevard fountain.",
+    "entranceTitle": "Getting to the amusement area",
+    "entranceText": "The amusement zone is beside the lake, a few minutes' walk from the Decebal Boulevard musical fountain. Enter via the Decebal entrance and follow the paths toward the water; the rides and Ferris wheel are clustered near the shore. Strada Valea Trandafirilor is the other main entry point.",
+    "dinnerTitle": "Dinner nearby",
+    "dinnerText": "Families often combine a ride session with a meal. Mi Piace on Strada Trandafirilor 4 and the restaurants along Strada Valea Trandafirilor are close; the MallDova food court (Strada Arborilor 21) is a short ride away for more options.",
+    "verifiedNote": "Information last verified October 2026. Ride availability and hours are set by the on-site operators, so check on arrival.",
     "faq": [
       {
         "q": "Is there a Ferris wheel in Rose Valley Park?",

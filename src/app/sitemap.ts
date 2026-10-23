@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import { getPathname, routing } from '@/i18n/routing';
 import { SITE } from '@/lib/site';
+import { ALL_TOPICS, isTopicLocale } from '@/lib/topics/topics';
 
 const ROUTES = [
   '/',
@@ -23,6 +24,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
         lastModified: new Date(),
         changeFrequency: 'monthly',
         priority: route === '/' ? 1 : 0.7,
+      });
+    }
+  }
+
+  // Topic pages are published in Romanian and English only.
+  for (const topic of ALL_TOPICS) {
+    for (const locale of ['ro', 'en'] as const) {
+      if (!isTopicLocale(locale)) continue;
+      entries.push({
+        url: `${SITE.baseUrl}/${locale}/${topic.path[locale]}`,
+        lastModified: new Date(),
+        changeFrequency: 'monthly',
+        priority: 0.6,
       });
     }
   }
