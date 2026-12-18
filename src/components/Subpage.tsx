@@ -35,15 +35,11 @@ const SECTION_KEYS: Record<Kind, Array<[string, string]>> = {
     ['locationTitle', 'locationText'],
     ['showTitle', 'showText'],
     ['visitTitle', 'visitText'],
-    ['entranceTitle', 'entranceText'],
-    ['dinnerTitle', 'dinnerText'],
   ],
   amusement: [
     ['ridesTitle', 'ridesText'],
     ['wheelTitle', 'wheelText'],
     ['tipsTitle', 'tipsText'],
-    ['entranceTitle', 'entranceText'],
-    ['dinnerTitle', 'dinnerText'],
   ],
   photos: [],
 };
@@ -104,15 +100,6 @@ export default function Subpage({ kind }: { kind: Kind }) {
         <p className="text-lg leading-relaxed mb-10" style={{ color: 'var(--text-secondary)' }}>
           {t('lead')}
         </p>
-
-        {t.has('verifiedNote') && (
-          <p
-            className="text-sm mb-10"
-            style={{ color: 'var(--text-secondary)' }}
-          >
-            {t('verifiedNote')}
-          </p>
-        )}
 
         {kind === 'photos' ? (
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-12">

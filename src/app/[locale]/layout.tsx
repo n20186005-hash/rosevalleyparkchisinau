@@ -22,34 +22,28 @@ const LOCALE_META: Record<
   }
 > = {
   ro: {
-    title: 'Parcul Valea Trandafirilor, Chișinău: hartă, atracții și restaurante',
-    description:
-      'Parcul Valea Trandafirilor din Chișinău: hartă și intrări, havuzul muzical, lacul, roata panoramică, program 24h și restaurantele din jur. Ghid practic actualizat octombrie 2026.',
-    ogTitle: 'Parcul Valea Trandafirilor Chișinău',
-    ogDescription:
-      'Ghid complet pentru Parcul „Valea Trandafirilor” din Chișinău: hartă, atracții, ce de făcut și restaurantele din apropiere.',
+    title: 'Parcul Valea Trandafirilor din Chișinău – intrări și lacuri',
+    description: 'Cum ajungi la havuzul de pe bd. Decebal sau la intrarea din str. Melestiu, cum alegi stația în Tranzy și unde faci o pauză lângă lacul nr. 1.',
+    ogTitle: 'Parcul Valea Trandafirilor din Chișinău – intrări și lacuri',
+    ogDescription: 'Cum ajungi la havuzul de pe bd. Decebal sau la intrarea din str. Melestiu, cum alegi stația în Tranzy și unde faci o pauză lângă lacul nr. 1.',
     htmlLang: 'ro',
     ogLocale: 'ro_RO',
     alternateName: 'Parcul „Valea Trandafirilor"',
   },
   en: {
-    title: 'Rose Valley Park, Chișinău: Map, Things to Do & Nearby Food',
-    description:
-      'Rose Valley Park (Parcul Valea Trandafirilor) in Chișinău: map and entrances, musical fountain, lake, Ferris wheel, 24-hour access and where to eat nearby. Practical visitor guide updated October 2026.',
-    ogTitle: 'Rose Valley Park Chișinău',
-    ogDescription:
-      'Visitor guide to Rose Valley Park in Chișinău: map, things to do, musical fountain, lake and nearby restaurants.',
+    title: 'Rose Valley Park, Chișinău – Entrances and Lake Walk',
+    description: 'Find the Decebal fountain and Melestiu entrance at Parcul Valea Trandafirilor, check transit stops in Tranzy and plan a lakeside walk with a break at Lake 1.',
+    ogTitle: 'Rose Valley Park, Chișinău – Entrances and Lake Walk',
+    ogDescription: 'Find the Decebal fountain and Melestiu entrance at Parcul Valea Trandafirilor, check transit stops in Tranzy and plan a lakeside walk with a break at Lake 1.',
     htmlLang: 'en',
     ogLocale: 'en_US',
     alternateName: 'Rose Valley Park',
   },
   zh: {
-    title: '玫瑰谷公园 基希讷乌 – 照片、音乐喷泉与旅游指南',
-    description:
-      '探索摩尔多瓦基希讷乌玫瑰谷公园：湖泊、音乐喷泉、游乐园、摩天轮、免费开放、24小时、地图与照片。2026年10月更新。',
-    ogTitle: '玫瑰谷公园 基希讷乌',
-    ogDescription:
-      '基希讷乌玫瑰谷公园（Parcul Valea Trandafirilor）旅游指南：音乐喷泉、湖泊、照片、位置与实用信息。',
+    title: '基希讷乌玫瑰谷公园｜入口、公交与湖边步行路线',
+    description: '去玫瑰谷公园（Parcul Valea Trandafirilor）看喷泉，从 Decebal 大道入园。了解 Melestiu 街入口、Tranzy 查站方法和一号湖小桥旁的休息点。',
+    ogTitle: '基希讷乌玫瑰谷公园｜入口、公交与湖边步行路线',
+    ogDescription: '去玫瑰谷公园（Parcul Valea Trandafirilor）看喷泉，从 Decebal 大道入园。了解 Melestiu 街入口、Tranzy 查站方法和一号湖小桥旁的休息点。',
     htmlLang: 'zh-CN',
     ogLocale: 'zh_CN',
     alternateName: '玫瑰谷公园',

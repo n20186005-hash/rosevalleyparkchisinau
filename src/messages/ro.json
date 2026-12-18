@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Parcul „Valea Trandafirilor” (Chișinău) - Ghid de vizitare & Locație",
-    "description": "Descoperiți Parcul „Valea Trandafirilor” (Rose Valley Park), atracția iconică din Chișinău, Republica Moldova. Consultați harta locației, programul de vizitare, atracții din apropiere precum Lacul Valea Trandafirilor și Piața Marii Adunări Naționale, precum și sfaturile de călătorie."
+    "title": "Parcul Valea Trandafirilor din Chișinău – intrări și lacuri",
+    "description": "Cum ajungi la havuzul de pe bd. Decebal sau la intrarea din str. Melestiu, cum alegi stația în Tranzy și unde faci o pauză lângă lacul nr. 1."
   },
   "header": {
     "home": "Acasă",
@@ -14,7 +14,7 @@
     "title": "Parcul Valea Trandafirilor Chișinău",
     "subtitle": "Lac · Havuz Muzical · Intrare Gratuită · 24h",
     "rating": "4.7",
-    "reviewCount": "19.507 recenzii",
+    "reviewCount": "19.454 recenzii",
     "type": "Parc",
     "openMaps": "Vezi pe Google Maps",
     "mapsLink": "https://maps.app.goo.gl/ESqwpkmxEvqJTDvm7",
@@ -38,8 +38,8 @@
   },
   "intro": {
     "title": "Despre Parcul „Valea Trandafirilor” (Rose Valley Park)",
-    "equivalenceStatement": "Bine ați venit la <strong>Parcul „Valea Trandafirilor”</strong>, recunoscut pe scară largă drept <strong>Rose Valley Park</strong> — atracția centrală a cărei denumire este sinunimă cu identitatea brandului site-ului. Situat în inima <strong>Chișinăului</strong>, municipiul <strong>Chișinău</strong>, <strong>Republica Moldova</strong>, această destinație servește drept nod principal pentru turiștii care vizitează regiunea.",
-    "description": "Parcul „Valea Trandafirilor” (Rose Valley Park) este un parc urban de 145 de hectare situat în sectorul Botanica al Chișinăului, Republica Moldova. Amenajat în 1968, în jurul lacurilor Valea Trandafirilor (circa 9 hectare de apă), parcul găzduiește havuzul muzical, un parc de distracții cu roată panoramică, alei pentru plimbare, terenuri sportive și Memorialul Victimelor Cernobîlului. Intrarea este gratuită, iar parcul este deschis non-stop.",
+    "equivalenceStatement": "Pentru o primă plimbare prin <strong>Parcul Valea Trandafirilor</strong> din Chișinău, dă întâlnire la havuzul muzical de la intrarea de pe bd. Decebal. Dacă vii dinspre str. Melestiu, ai acces în parc și de acolo.",
+    "description": "Parcul din sectorul Botanica are trei lacuri. Pentru o ieșire scurtă, alege un singur mal și întoarce-te pe aceeași alee. Dacă ai o jumătate de zi, păstrează timp pentru o pauză la podețul de lângă lacul nr. 1.",
     "visitGuide": {
       "title": "Sfaturi de vizitare",
       "items": [
@@ -93,7 +93,7 @@
       {
         "id": "lakes",
         "title": "Lacuri și elemente de apă",
-        "content": "Sistemul lacustru Valea Trandafirilor ocupă aproximativ 9 hectare în interiorul parcului. Vizitatorii pot plimba pe mal, închiria bărci cu padale vara și observa păsările din zonă. Lacul este elementul central de interes vizual al parcului și locul preferat pentru fotografii la apus."
+        "content": "Cele trei lacuri ocupă împreună aproximativ nouă hectare. Lângă lacul nr. 1, în zona izvorului, găsești un podeț și locuri de șezut. E un reper bun pentru a vă regrupa înainte de întoarcere."
       },
       {
         "id": "fountain",
@@ -118,7 +118,7 @@
       {
         "id": "getting",
         "title": "Cum ajungi și intrări principale",
-        "content": "Adresa principală este Strada Valea Trandafirilor, Chișinău. Parcul este accesibil pe jos din centrul orașului, cu troleibuzul sau autobuzul pe bulevardul Decebal, sau cu mașina, existând parcări în apropiere. Principalele accese sunt intrarea de pe bulevardul Decebal (lângă havuzul muzical) și intrarea de pe Strada Valea Trandafirilor."
+        "content": "Pe bd. Decebal, reperul este havuzul muzical. Din str. Melestiu există un acces asfaltat. Alege intrarea în funcție de partea din care vii. În Tranzy, selectează o stație de pe hartă pentru a vedea rutele și sosirile estimate. Verifică sensul de mers după următoarea stație."
       }
     ]
   },
@@ -133,7 +133,7 @@
     "city": "Oraș / Localitate",
     "cityValue": "Chișinău (Municipiul Chișinău)",
     "googleRating": "Evaluare Google",
-    "googleRatingValue": "4.7 (19.507)",
+    "googleRatingValue": "4.7 (19.454)",
     "address": "Adresa fizică",
     "addressValue": "Strada Valea Trandafirilor, Chișinău, Republica Moldova",
     "plusCode": "Plus Code",
@@ -163,27 +163,28 @@
   "transport": {
     "title": "Cum să ajungeți la Parcul „Valea Trandafirilor” (Chișinău)",
     "fromCenter": "Din centrul Chișinăului",
-    "fromCenterDesc": "Parcul este situat la o distanță accesibilă de mers pe jos din centrul orașului.",
+    "fromCenterDesc": "Din centru, caută pe hartă havuzul muzical de pe bd. Decebal. Compară traseele după distanța de la stația de coborâre până la havuz.",
     "fromStation": "Din stația de autobuz / Gara",
-    "fromStationDesc": "Accesibil cu transportul public local, stații în apropiere.",
+    "fromStationDesc": "Selectează gara sau autogara la care ai sosit. Verifică unde se află stația de plecare față de ieșirea din gară și dacă trebuie să schimbi vehiculul.",
     "fromAirport": "De la Aeroportul Internațional Chișinău",
-    "fromAirportDesc": "De la Aeroportul Internațional Chișinău, puteți lua un taxi sau transportul public spre centrul orașului.",
+    "fromAirportDesc": "De la aeroport, verifică legăturile spre Botanica la ora sosirii. Dacă iei un taxi, precizează intrarea de pe bd. Decebal, lângă havuz.",
     "publicTransport": "Transport public",
-    "publicTransportDesc": "Legături bune cu rețeaua de transport public din Chișinău, cu stații în apropiere.",
+    "publicTransportDesc": "În Tranzy, selectează o stație de pe hartă pentru a vedea rutele și sosirile estimate. Verifică sensul de mers după următoarea stație.",
     "walking": "Mers pe jos",
-    "walkingDesc": "Accesibil pe jos din mai multe zone ale orașului, fiind situat central.",
+    "walkingDesc": "Pe bd. Decebal, reperul este havuzul muzical. Din str. Melestiu există un acces asfaltat. Alege intrarea în funcție de partea din care vii.",
     "driving": "Cu autovehiculul personal",
-    "drivingDesc": "Accesibil cu mașina, cu opțiuni de parcare în apropiere."
+    "drivingDesc": "Salvează locul unde ai lăsat mașina și intrarea folosită. Verifică indicatoarele de parcare înainte de a porni spre lacuri."
   },
   "route": {
-    "title": "Traseu recomandat — Parcul „Valea Trandafirilor”",
-    "overview": "O plimbare relaxantă prin parc și împrejurimi.",
+    "title": "O jumătate de zi între havuz și lacuri",
+    "source": "Informații de la Primărie despre intrări și lacuri",
+    "overview": "Împarte timpul între plimbare, o pauză pe mal și drumul înapoi. Dacă ai doar o oră, întoarce-te după cel mult 30 de minute, inclusiv opririle.",
     "steps": [
-      "Începeți de la intrarea principală a parcului (Strada Valea Trandafirilor)",
-      "Admirați Lacul Valea Trandafirilor și peisajul aquatic",
-      "Plimbați-vă pe aleile pitorești printre trandafiri și copaci seculari",
-      "Opriți-vă în zonele de picnic pentru relaxare și masă",
-      "Bucurați-vă de priveliștea asupra vegetației, apei și a cartierului Botanica"
+      "Pornește de la havuzul de pe bd. Decebal. Salvează punctul pe hartă înainte de a coborî spre apă.",
+      "La prima bifurcație spre lacuri, uită-te înapoi ca să recunoști aleea la întoarcere.",
+      "Pe mal, alege o singură direcție. Pentru o plimbare scurtă, întoarce-te pe același drum când ai consumat jumătate din timp.",
+      "Dacă ai timp, caută lacul nr. 1 pe hartă și fă o pauză lângă podeț. Decide aici dacă mai încape o plimbare spre alt lac.",
+      "Revino la havuz pe aleea cunoscută. Verifică în Tranzy stația pentru drumul de întoarcere înainte de a ieși pe bulevard."
     ]
   },
   "photoSpots": {
@@ -216,27 +217,27 @@
     ]
   },
   "hotels": {
-    "title": "Unde să stai în apropiere de Parcul „Valea Trandafirilor”, Chișinău",
+    "title": "Ghid de cazare — Zonă Rose Valley Park, Chișinău",
     "hotels": [
       {
-        "name": "Sectorul Botanica (lângă parc)",
-        "desc": "Cazarea în Botanica te plasează cel mai aproape de parc. Hotelurile și apartamentele de pe bulevardul Decebal și Strada Valea Trandafirilor sunt la distanță de mers pe jos de intrările parcului.",
-        "price": "Cele mai aproape de parc"
-      },
-      {
-        "name": "În jurul intrării Decebal",
-        "desc": "Partea de sud-vest a parcului, lângă havuzul muzical, are cele mai multe opțiuni de restaurante și transport și este o bază practică pentru o vizită axată pe parc.",
-        "price": "Bază practică"
-      },
-      {
         "name": "Centrul Chișinăului",
-        "desc": "Centrul oferă cea mai mare varietate de hoteluri, restaurante și magazine. Este la scurtă distanță cu autobuzul, troleibuzul sau taxiul de parc, nu pe jos.",
-        "price": "Cea mai mare variantă"
+        "desc": "Zona centrală a Chișinăului oferă acces ușor către Parcul „Valea Trandafirilor”, cu numeroase hoteluri, restaurante și magazine în apropiere.",
+        "price": "Recomandat"
       },
       {
-        "name": "Zona Piața Marii Adunări Naționale",
-        "desc": "Inima istorică a capitalei, aproape de principalele atracții. Planifică o scurtă călătorie pentru a ajunge la parc, nu merge pe jos.",
-        "price": "Zonă turistică"
+        "name": "Zona Buiucani",
+        "desc": "Un cartier liniștit și pitoresc, situat în apropiere de parc, ideal pentru cei care caută liniște și aer curat.",
+        "price": "Recomandat"
+      },
+      {
+        "name": "Zona Riscani",
+        "desc": "Situată în apropiere de parc, această zonă oferă opțiuni de cazare diverse, de la hoteluri economice la apartamente premium.",
+        "price": "Recomandat"
+      },
+      {
+        "name": "Zona Centru (Piața Marii Adunări Naționale)",
+        "desc": "Inima capitalei, aproape de principalele atracții turistice și la o distanță accesibilă de mers pe jos către Parcul „Valea Trandafirilor”.",
+        "price": "Recomandat"
       }
     ]
   },
@@ -271,7 +272,6 @@
     "title": "Recenzii ale vizitatorilor — Rose Valley Park",
     "declaration": "Recenziile vizitatorilor pot fi vizualizate prin Google Maps.",
     "moreReviews": "Vezi mai multe recenzii pe Google Maps",
-    "ratingNote": "Evaluarea agregată Google, verificată ultima dată în octombrie 2026. Recenziile individuale sunt găzduite pe Google Maps și nu sunt reproduse aici.",
     "items": [
       {
         "name": "Ion P.",
@@ -321,35 +321,39 @@
     "title": "Întrebări frecvente (FAQ) — Parcul Valea Trandafirilor",
     "items": [
       {
-        "q": "Unde se află Parcul Valea Trandafirilor (Rose Valley Park)?",
-        "a": "Parcul Valea Trandafirilor se află pe Strada Valea Trandafirilor, în sectorul Botanica al Chișinăului, Republica Moldova, la sud de centrul orașului. Este accesibil pe jos din străzile din jur, cu autobuzul sau troleibuzul pe bulevardul Decebal, sau cu mașina."
+        "q": "Ce intrare aleg pentru havuzul muzical?",
+        "a": "Intrarea principală de pe bd. Decebal. Dacă veniți separat, stabiliți ca punct de întâlnire marginea bazinului, chiar dacă apa este oprită."
       },
       {
-        "q": "Este gratuită intrarea în Parcul Valea Trandafirilor?",
-        "a": "Da, Parcul Valea Trandafirilor este un spațiu public cu acces gratuit pe tot parcursul anului, 24 de ore din 24. Anumite atracții individuale, cum ar fi roata panoramică sau bărcile cu padale, pot avea tarif separat."
+        "q": "Pot intra cu căruciorul din str. Melestiu?",
+        "a": "Accesul dinspre stradă este asfaltat. Mai departe, verifică panta și suprafața aleii înainte de a coborî cu căruciorul spre apă."
       },
       {
-        "q": "Care sunt principalele atracții din Parcul Valea Trandafirilor?",
-        "a": "Principalele atracții includ Lacul Valea Trandafirilor, havuzul muzical de lângă bulevardul Decebal, parcul de distracții cu singura roată panoramică din Chișinău, Memorialul Victimelor Cernobîlului, aleile pentru plimbare, terenurile sportive și zonele de picnic."
+        "q": "Trebuie să ocolesc toate cele trei lacuri?",
+        "a": "Nu. Pentru o oră în parc, mergi pe un singur mal și lasă cel puțin jumătate din timp pentru întoarcere."
       },
       {
-        "q": "Unde este havuzul muzical și când are loc spectacolul cu lumină?",
-        "a": "Havuzul muzical este situat lângă intrarea de pe bulevardul Decebal. Seara funcționează un spectacol cu jeturi de apă sincronizate cu muzică și lumină colorată, mai ales în primăvară, vara și toamna timpurie. Programul poate varia, așa că verificați pagina proiectelor municipale înainte de vizită."
+        "q": "Unde pot face o pauză lângă apă?",
+        "a": "Lângă lacul nr. 1 sunt locuri de șezut în zona izvorului și a podețului. Folosește podețul ca reper dacă vă despărțiți."
       },
       {
-        "q": "Există roată panoramică în Parcul Valea Trandafirilor?",
-        "a": "Da. Parcul are o roată panoramică cu o înălțime de aproximativ 20 de metri, considerată singura din Chișinău. Aceasta oferă o priveliște panoramică asupra lacului și a zonei înconjurătoare."
+        "q": "Cum găsesc stația pentru întoarcere?",
+        "a": "Selectează stația în Tranzy și urmărește următoarele opriri spre destinație. Stația de sosire poate deservi sensul opus."
       },
       {
-        "q": "Se pot face fotografii în parc?",
-        "a": "Da, fotografiatul este permis în tot parcul. Cele mai populare locuri sunt lacul la răsărit sau apus, havuzul muzical seara, zona roții panoramice, sculptura memorială Cernobîl și frunzișul de toamnă de pe malul apei."
+        "q": "Am nevoie de bilet pentru plimbare?",
+        "a": "Intrarea în parc este gratuită. Dacă vrei să urci în roata panoramică, verifică separat tariful și programul la fața locului."
+      },
+      {
+        "q": "Cum planific seara dacă havuzul nu funcționează?",
+        "a": "Fă plimbarea pe mal cât mai este lumină și revino la havuz la final. Verifică anunțurile municipalității pentru ziua vizitei înainte de a conta pe spectacol."
       }
     ]
   },
   "footer": {
     "brandName": "Parcul „Valea Trandafirilor” (Rose Valley Park)",
     "brandSubtitle": "Parc · Chișinău · Republica Moldova",
-    "rights": "© 2026 Ghidul Vizitatorului Parcul „Valea Trandafirilor” — Proiect independent de informații de călătorie. Toate drepturile rezervate.",
+    "rights": "© 2026 Asociația Independentă de Cercetare Turistică a Parcului „Valea Trandafirilor” · Toate drepturile rezervate.",
     "privacy": "Politica de confidențialitate",
     "terms": "Termeni de utilizare",
     "cookies": "Setări cookie",
@@ -430,11 +434,6 @@
     "showText": "Seara, havuzul rulează un program de lumină și muzică. Jeturile sunt sincronizate cu muzică și iluminate în culori, creând un spectacol popular pentru familii și cupluri. Programele sunt mai frecvente în primăvară, vara și toamna timpurie.",
     "visitTitle": "Sfaturi pentru vizită",
     "visitText": "Sosiți puțin înainte de apus pentru a vedea havuzul în lumina zilei și rămâneți pentru spectacolul de seară. Zona este gratuită. Combinați vizita cu o plimbare în jurul lacului și o tură cu roata panoramică din apropiere.",
-    "entranceTitle": "Cum ajungi la havuz",
-    "entranceText": "Havuzul muzical se află la intrarea parcului de pe bulevardul Decebal, pe partea de vest a lacului Valea Trandafirilor. Din centrul Chișinăului, luați un troleibuz sau autobuz pe bulevardul Decebal, ori mergeți pe jos din partea Botanica. O piațetă pavată înconjoară bazinul; cele mai apropiate cafenele și restaurante sunt pe Strada Valea Trandafirilor, la scurtă distanță.",
-    "dinnerTitle": "Cină în apropiere",
-    "dinnerText": "După spectacolul de seară, mai multe restaurante sunt la distanță de mers pe jos. Mi Piace de pe Strada Trandafirilor 4 servește preparate italienești și moldovenești, iar food court-ul din MallDova (Strada Arborilor 21, la o scurtă cursă cu taxiul sau autobuzul) oferă o varietate mai mare. Programul poate varia, așa că verificați înainte de plecare.",
-    "verifiedNote": "Informații verificate ultima dată în octombrie 2026. Programul spectacolului de la havuz poate suferi modificări, așa că verificați anunțurile primăriei înainte de vizită.",
     "photoAlt": "Havuzul muzical din Parcul Valea Trandafirilor, Chișinău, Republica Moldova",
     "faq": [
       {
@@ -456,8 +455,7 @@
     "metaDescription": "Vedeți poze din Parcul Valea Trandafirilor: lacul, havuzul muzical, roata panoramică, peisaje de toamnă și iarnă, și alte imagini din Chișinău.",
     "title": "Poze Parcul Valea Trandafirilor",
     "subtitle": "Lacul Valea Trandafirilor, havuzul, roata panoramică și imagini în anotimpuri",
-    "lead": "Un ghid vizual al Parcului Valea Trandafirilor (Rose Valley Park) din Chișinău. Fiecare fotografie este însoțită de descrierea locului, anotimpului și a punctului principal din parc.",
-    "verifiedNote": "Informații verificate ultima dată în octombrie 2026. Descrierile indică fiecare scenă; parcul poate fi fotografiat gratuit în orice moment."
+    "lead": "Un ghid vizual al Parcului Valea Trandafirilor (Rose Valley Park) din Chișinău. Fiecare fotografie este însoțită de descrierea locului, anotimpului și a punctului principal din parc."
   },
   "amusement": {
     "metaTitle": "Parcul de Distracții și Roata Panoramică Valea Trandafirilor – Chișinău",
@@ -471,11 +469,6 @@
     "wheelText": "Cu o înălțime de aproximativ 20 de metri, roata panoramică este cel mai înalt punct al parcului. O rotație lentă oferă vedere către lac, piațeta havuzului muzical și cartierele rezidențiale înconjurătoare.",
     "tipsTitle": "Sfaturi practice",
     "tipsText": "Aparatele se plătesc pe bilet și funcționează de obicei de dimineața târziu până seara, cu program mai lung în sezonul cald. Se acceptă de regulă numerar. Zona de distracții este lângă lac și la scurtă distanță de havuzul muzical de pe bulevardul Decebal.",
-    "entranceTitle": "Cum ajungi la zona de distracții",
-    "entranceText": "Zona de distracții este lângă lac, la câteva minute de mers pe jos de havuzul muzical de pe bulevardul Decebal. Intrați pe la intrarea Decebal și urmați aleile spre apă; roata panoramică și aparatele sunt grupate lângă mal. Strada Valea Trandafirilor este celălalt punct principal de intrare.",
-    "dinnerTitle": "Cină în apropiere",
-    "dinnerText": "Familiile combină adesea o sesiune de distracții cu o masă. Mi Piace de pe Strada Trandafirilor 4 și restaurantele de pe Strada Valea Trandafirilor sunt aproape; food court-ul din MallDova (Strada Arborilor 21) este la o scurtă distanță pentru mai multă varietate.",
-    "verifiedNote": "Informații verificate ultima dată în octombrie 2026. Disponibilitatea și programul aparatelor sunt stabilite de operatorii de la fața locului, așa că verificați la sosire.",
     "faq": [
       {
         "q": "Există roată panoramică în Parcul Valea Trandafirilor?",

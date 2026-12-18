@@ -8,7 +8,7 @@ export default function RouteSection() {
   const steps = (messages?.route?.steps || []) as string[];
 
   return (
-    <section className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
+    <section id="half-day" className="section-padding" style={{ background: 'var(--bg-secondary)' }}>
       <div className="max-w-4xl mx-auto">
         <h2
           className="font-display text-3xl sm:text-4xl font-semibold mb-6"
@@ -19,7 +19,8 @@ export default function RouteSection() {
         <div className="w-12 h-0.5 mb-8" style={{ background: 'var(--accent)' }} />
 
         <p className="text-lg leading-relaxed mb-10" style={{ color: 'var(--text-secondary)' }}>
-          {t('overview')}
+          {t('overview')}{' '}
+          <a className="underline" href="https://proiecte.chisinau.md/ro/pv-574-reabilitarea-parcului-andquot-valea-trandafirilorandquot">{t('source')}</a>
         </p>
 
         <div className="relative">

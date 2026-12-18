@@ -14,7 +14,6 @@ import Gallery from '@/components/Gallery';
 import Reviews from '@/components/Reviews';
 import FAQSection from '@/components/FAQSection';
 import MapEmbed from '@/components/MapEmbed';
-import TopicLinks from '@/components/TopicLinks';
 import Footer from '@/components/Footer';
 
 export default async function HomePage({
@@ -42,7 +41,6 @@ export default async function HomePage({
         <HotelsSection />
         <Reviews />
         <FAQSection />
-        {locale !== 'zh' && <TopicLinks locale={locale} />}
         <MapEmbed />
       </main>
       <Footer />

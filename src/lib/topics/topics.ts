@@ -15,7 +15,9 @@ const RAW_TOPICS: Topic[] = [
 
 // The topic data referenced /images/* but the assets live under /gallery/*.
 // Normalize once here so the rest of the app can trust the resolved path.
-export const ALL_TOPICS: Topic[] = RAW_TOPICS.map((t) => ({
+// Keep the unpublished guides out of routes, navigation and sitemap.
+const publishedSlugs = new Set<string>();
+export const ALL_TOPICS: Topic[] = RAW_TOPICS.filter(t => publishedSlugs.has(t.slug)).map((t) => ({
   ...t,
   image: t.image.startsWith('/images/')
     ? t.image.replace('/images/', '/gallery/')

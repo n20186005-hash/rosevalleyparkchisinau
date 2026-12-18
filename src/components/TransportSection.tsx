@@ -110,7 +110,9 @@ function TransportCard({ icon, title, description }: { icon: ReactNode; title: s
       </div>
       <div>
         <h3 className="font-semibold mb-1" style={{ color: 'var(--text-primary)' }}>{title}</h3>
-        <p className="text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{description}</p>
+        <p className="text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{description.split(/(Tranzy)/).map((part, i) => part === 'Tranzy' ? (
+          <a key={i} className="underline" href="https://proiecte.chisinau.md/ro/pv-542-aplicatia-pentru-calatori-andquot-tranzyandquot">Tranzy</a>
+        ) : part)}</p>
       </div>
     </div>
   );

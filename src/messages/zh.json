@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "玫瑰谷公园 (基希讷乌) - 旅游指南与位置地图",
-    "description": "探索摩尔多瓦共和国基希讷乌的标志性地标——玫瑰谷公园（Parcul „Valea Trandafirilor”，Rose Valley Park）。查看位置地图、开放时间、周边玫瑰谷湖与大国民议会广场等景点，以及旅行贴士。"
+    "title": "基希讷乌玫瑰谷公园｜入口、公交与湖边步行路线",
+    "description": "去玫瑰谷公园（Parcul Valea Trandafirilor）看喷泉，从 Decebal 大道入园。了解 Melestiu 街入口、Tranzy 查站方法和一号湖小桥旁的休息点。"
   },
   "header": {
     "home": "首页",
@@ -14,7 +14,7 @@
     "title": "玫瑰谷公园 基希讷乌",
     "subtitle": "湖泊 · 音乐喷泉 · 免费开放 · 全天24小时",
     "rating": "4.7",
-    "reviewCount": "19,507 条评价",
+    "reviewCount": "19,454 条评价",
     "type": "公园",
     "openMaps": "在Google地图上查看位置",
     "mapsLink": "https://maps.app.goo.gl/ESqwpkmxEvqJTDvm7",
@@ -38,8 +38,8 @@
   },
   "intro": {
     "title": "关于玫瑰谷公园（Parcul „Valea Trandafirilor” / Rose Valley Park）",
-    "equivalenceStatement": "欢迎访问<strong>玫瑰谷公园</strong>，其官方登记名称为<strong>Parcul „Valea Trandafirilor”</strong>，在国际旅游语境中通常被称为<strong>Rose Valley Park</strong>——本域名 rosevalleyparkchisinau.com 的语义核心即指向此实体。公园坐落于<strong>摩尔多瓦共和国</strong>·<strong>基希讷乌直辖市</strong>·<strong>基希讷乌</strong>市的中心地带，是访问摩尔多瓦首都的旅客必经的核心旅游枢纽与生态休闲节点。",
-    "description": "玫瑰谷公园（Parcul Valea Trandafirilor，Rose Valley Park）位于摩尔多瓦基希讷乌市 Botanica 区，是一座占地 145 公顷的城市公园。公园始建于 1968 年，围绕约 9 公顷的玫瑰谷湖群而建，设有音乐喷泉、游乐园与摩天轮、散步步道、运动场以及切尔诺贝利遇难者纪念碑。公园全天 24 小时免费开放。",
+    "equivalenceStatement": "第一次去<strong>玫瑰谷公园</strong>（Parcul Valea Trandafirilor），可以约在 Decebal 大道主入口的音乐喷泉旁见面。如果从 Melestiu 街方向过来，沿街也有入口。",
+    "description": "公园位于基希讷乌的 Botanica 区，园内有三座湖。时间短就选一段湖岸原路往返。有半天时间，可以把一号湖小桥旁的休息区安排在行程中段。",
     "visitGuide": {
       "title": "游览建议（Visit Tips）",
       "items": [
@@ -93,7 +93,7 @@
       {
         "id": "lakes",
         "title": "湖泊与水景",
-        "content": "玫瑰谷湖群占地约 9 公顷，是公园的视觉中心。游客可以沿湖岸散步，夏季租用脚踏船，并观赏栖息的水鸟。日出与日落时分的湖面是公园内最受欢迎的摄影场景。"
+        "content": "三座湖的水域合计约九公顷。一号湖泉眼附近设有座椅和小桥。同行的人想多走一段，可以约好在桥旁会合。"
       },
       {
         "id": "fountain",
@@ -118,7 +118,7 @@
       {
         "id": "getting",
         "title": "如何到达与入口",
-        "content": "公园主地址为 Strada Valea Trandafirilor, Chișinău。可从市中心步行前往，也可乘坐 Decebal 大道沿线的无轨电车/公交车，或自驾并在附近停车。主要入口包括 Decebal 大道入口（靠近音乐喷泉）和 Strada Valea Trandafirilor 入口。"
+        "content": "从 Decebal 大道来，认准音乐喷泉。从 Strada Melestiu 方向来，可走这条街通往园内的沥青路。 在 Tranzy 地图上点选站点，查看经过的线路和预计到站时间。上车前对照下一站，确认行驶方向。"
       }
     ]
   },
@@ -133,7 +133,7 @@
     "city": "城市 / 行政辖区",
     "cityValue": "基希讷乌（Chișinău / 基希讷乌直辖市）",
     "googleRating": "谷歌评分",
-    "googleRatingValue": "4.7 (19,507 条评价)",
+    "googleRatingValue": "4.7 (19,454 条评价)",
     "address": "实体地址",
     "addressValue": "Strada Valea Trandafirilor, Chișinău, 摩尔多瓦共和国（Republic of Moldova）",
     "plusCode": "Plus Code",
@@ -163,27 +163,28 @@
   "transport": {
     "title": "交通指南 — 如何抵达玫瑰谷公园（基希讷乌）",
     "fromCenter": "从基希讷乌市中心",
-    "fromCenterDesc": "公园距离市中心步行可达。",
+    "fromCenterDesc": "从市中心出发，把目的地设在 Bulevardul Decebal 的音乐喷泉。比较几条公交路线时，看看各下车站离喷泉还有多远。",
     "fromStation": "从汽车站 / 中央火车站",
-    "fromStationDesc": "可乘坐本地公共交通到达，附近有站点。",
+    "fromStationDesc": "先选实际抵达的火车站或长途汽车站，再查哪个出口靠近上车站，途中是否需要换乘。",
     "fromAirport": "从基希讷乌国际机场",
-    "fromAirportDesc": "从基希讷乌国际机场，可乘坐出租车或公共交通前往市中心。",
+    "fromAirportDesc": "按航班落地时间查前往 Botanica 区的接驳。乘出租车时可向司机出示 Bulevardul Decebal，并说明在公园音乐喷泉附近下车。",
     "publicTransport": "公共交通",
-    "publicTransportDesc": "基希讷乌公共交通网络连接良好，附近有站点。",
+    "publicTransportDesc": "在 Tranzy 地图上点选站点，查看经过的线路和预计到站时间。上车前对照下一站，确认行驶方向。",
     "walking": "步行",
-    "walkingDesc": "从城市多个区域步行可达，位于市中心。",
+    "walkingDesc": "从 Decebal 大道来，认准音乐喷泉。从 Strada Melestiu 方向来，可走这条街通往园内的沥青路。",
     "driving": "自驾",
-    "drivingDesc": "可驾车到达，附近有停车选项。"
+    "drivingDesc": "停车后分别标记车位和入园地点。离开车辆前先核对现场停车标志及限制。"
   },
   "route": {
-    "title": "推荐游览路线 — 玫瑰谷公园",
-    "overview": "沿推荐路线在公园和周边悠闲漫步，完整覆盖核心亮点。",
+    "title": "玫瑰谷公园半日游怎么走",
+    "source": "市政府入口与湖区介绍",
+    "overview": "把时间分给湖边散步、中途休息和返回入口三段。如果只有一小时，拍照和停留也算在内，最迟走到第 30 分钟就折返。",
     "steps": [
-      "从公园主入口（Strada Valea Trandafirilor）进入",
-      "欣赏玫瑰谷湖（Valea Trandafirilor Lake）与水景",
-      "穿越玫瑰种植小径与百年古树林荫道",
-      "在野餐区停留、休憩并进食",
-      "欣赏植被、湖面与 Botanica 区的城市天际线"
+      "从 Decebal 大道的音乐喷泉出发。往湖边走之前，先在地图上收藏喷泉位置。",
+      "遇到岔路时，回头看一眼通往喷泉的那条路，记住返程时能认出的路标。",
+      "到水边后选一个方向沿岸走。短途散步走到一半时间就回头，无需绕湖一圈。",
+      "时间充裕的话，在地图上找到一号湖（Lacul nr. 1），到小桥旁坐一坐，再看是否来得及去下一座湖。",
+      "沿来路回到喷泉。走出公园前，在 Tranzy 上确认返程站点和下一班车的预计到站时间。"
     ]
   },
   "photoSpots": {
@@ -216,27 +217,27 @@
     ]
   },
   "hotels": {
-    "title": "玫瑰谷公园周边住宿 — 基希讷乌住哪里",
+    "title": "周边住宿指南 — 玫瑰谷公园区域（基希讷乌）",
     "hotels": [
       {
-        "name": "Botanica 区（近公园）",
-        "desc": "住在 Botanica 区离公园最近。Decebal 大道与 Strada Valea Trandafirilor 沿线的酒店和公寓，步行即可到达公园各入口。",
-        "price": "离公园最近"
-      },
-      {
-        "name": "Decebal 入口周边",
-        "desc": "公园西南侧、音乐喷泉附近餐饮与交通最集中，是以公园为核心的行程最实用的落脚处。",
-        "price": "最实用的落脚处"
-      },
-      {
         "name": "基希讷乌中心区",
-        "desc": "中心区酒店、餐厅和商店选择最多，但需乘公交、无轨电车或出租车约短途车程抵达公园，无法步行。",
-        "price": "选择最多"
+        "desc": "基希讷乌中心区可轻松前往玫瑰谷公园，附近有众多酒店、餐厅和商店。",
+        "price": "推荐区域"
       },
       {
-        "name": "大国民议会广场周边",
-        "desc": "首都历史核心，靠近主要景点。前往玫瑰谷公园需要短途乘车，不建议步行。",
-        "price": "景点集中区"
+        "name": "布尤卡尼区（Buiucani）",
+        "desc": "一个安静风景的社区，位于公园附近，适合寻求宁静和新鲜空气的人。",
+        "price": "推荐区域"
+      },
+      {
+        "name": "里斯卡尼区（Riscani）",
+        "desc": "位于公园附近，该区域提供多样化的住宿选择，从经济型酒店到高级公寓。",
+        "price": "推荐区域"
+      },
+      {
+        "name": "中心区（大国民议会广场周边）",
+        "desc": "首都的心脏地带，靠近主要旅游景点，步行即可到达玫瑰谷公园。",
+        "price": "推荐区域"
       }
     ]
   },
@@ -271,7 +272,6 @@
     "title": "游客评价 — 玫瑰谷公园",
     "declaration": "评价信息可通过Google地图查看。",
     "moreReviews": "在Google地图上查看更多评价",
-    "ratingNote": "谷歌综合评分为聚合数据，最近核对于 2026 年 10 月。逐条评价由 Google 地图托管，本站不予转载。",
     "items": [
       {
         "name": "Ion P.",
@@ -321,35 +321,39 @@
     "title": "常见问题（FAQ）— 玫瑰谷公园",
     "items": [
       {
-        "q": "玫瑰谷公园（Rose Valley Park）位于哪里？",
-        "a": "玫瑰谷公园（Parcul Valea Trandafirilor，Rose Valley Park）位于摩尔多瓦共和国基希讷乌市 Botanica 区的 Strada Valea Trandafirilor，位于 Botanica 区，在市中心以南。可从周边街道步行抵达，也可乘坐 Decebal 大道沿线的无轨电车或公交车，或自驾前往。"
+        "q": "看音乐喷泉走哪个入口？",
+        "a": "走 Decebal 大道主入口。即使喷泉没有喷水，水池边也是容易辨认的会合点。"
       },
       {
-        "q": "玫瑰谷公园是否免费开放？",
-        "a": "是的，玫瑰谷公园属于公共空间，全年免费开放，全天24小时可进入。摩天轮、脚踏船等个别项目可能单独收费。"
+        "q": "推婴儿车可以从 Melestiu 街进园吗？",
+        "a": "从这条街进园有沥青路。继续下到湖边前，先看下一段的坡度和路面，避免推车走到难以返回的地方。"
       },
       {
-        "q": "玫瑰谷公园内有哪些主要景点？",
-        "a": "主要景点包括玫瑰谷湖、Decebal 大道附近的音乐喷泉、拥有基希讷乌唯一摩天轮的游乐园、切尔诺贝利遇难者纪念碑、林荫步道、运动场以及野餐区。"
+        "q": "一小时能逛三座湖吗？",
+        "a": "建议只走一段湖岸，至少留半小时原路返回入口。途中拍照或休息久了，就提前折返。"
       },
       {
-        "q": "音乐喷泉在哪里？晚上有灯光秀吗？",
-        "a": "音乐喷泉位于 Decebal 大道入口附近。傍晚会有音乐、彩色灯光与水柱配合的灯光秀，春、夏及早秋最为常见。具体开放时间可能变动，建议出发前查看市政项目页面。"
+        "q": "湖边哪里可以坐下来休息？",
+        "a": "一号湖靠近泉眼和小桥的区域设有座椅。同行者分开散步时，可以约在小桥旁集合。"
       },
       {
-        "q": "玫瑰谷公园有摩天轮吗？",
-        "a": "有。公园内的摩天轮高约 20 米，据说是基希讷乌唯一的摩天轮，可俯瞰湖面与周围绿地，是家庭周末的热门选择。"
+        "q": "怎么确认返程公交站？",
+        "a": "在 Tranzy 上选中站点，查看后续几站是否通往目的地。来时的下车站可能只服务相反方向。"
       },
       {
-        "q": "可以在玫瑰谷公园拍照吗？",
-        "a": "可以，整个公园均允许拍照。最受欢迎的拍照点包括日出或日落时的湖面、夜晚的音乐喷泉、摩天轮区域、切尔诺贝利纪念碑雕塑，以及秋季湖边的红叶。"
+        "q": "湖边散步需要买票吗？",
+        "a": "入园散步免费。想坐摩天轮的话，到游乐区另行确认票价和开放时间。"
+      },
+      {
+        "q": "如果音乐喷泉停演，傍晚怎么安排？",
+        "a": "趁天亮先走湖岸，回程再经过喷泉。专程看表演前，先查市政府是否发布了当天的运行公告。"
       }
     ]
   },
   "footer": {
     "brandName": "玫瑰谷公园（Parcul „Valea Trandafirilor” / Rose Valley Park）",
     "brandSubtitle": "公园 · 基希讷乌 · 摩尔多瓦共和国",
-    "rights": "© 2026 玫瑰谷公园游客指南 — 独立旅行资讯项目。保留所有权利。",
+    "rights": "© 2026 玫瑰谷公园独立旅游研究协会 · 保留所有权利。",
     "privacy": "隐私政策",
     "terms": "服务条款",
     "cookies": "Cookie 设置",
@@ -430,11 +434,6 @@
     "showText": "傍晚时分，喷泉会上演音乐灯光秀，水柱随音乐律动并由彩色灯光照亮，春、夏及早秋最为常见。具体场次可能变动，建议出发前查看市政项目页面。",
     "visitTitle": "游览建议",
     "visitText": "建议在日落前到达，先欣赏日光下的喷泉，再等待晚间灯光秀。喷泉区域免费开放，可与湖边漫步和附近摩天轮一并游览。",
-    "entranceTitle": "如何到达喷泉",
-    "entranceText": "音乐喷泉位于玫瑰谷公园 Decebal 大道入口附近、玫瑰谷湖西岸。从基希讷乌市中心可乘坐 Decebal 大道沿线的无轨电车或公交车，也可从 Botanica 一侧步行前往。喷池周围是铺设好的广场与长椅，最近的咖啡馆与餐厅集中在 Strada Valea Trandafirilor，步行可达。",
-    "dinnerTitle": "附近晚餐",
-    "dinnerText": "看完晚间灯光秀后，步行范围内有多家餐厅。位于 Strada Trandafirilor 4 的 Mi Piace 供应意式与摩尔多瓦菜；Arborilor 21 街的 MallDova 美食广场（乘出租车或公交短途可达）选择更多。请注意营业时间可能变动，建议出发前确认。",
-    "verifiedNote": "信息最近核对于 2026 年 10 月。喷泉灯光秀场次可能变动，出发前请参考市政公告。",
     "photoAlt": "基希讷乌玫瑰谷公园的音乐喷泉，摩尔多瓦",
     "faq": [
       {
@@ -456,8 +455,7 @@
     "metaDescription": "浏览玫瑰谷公园照片：湖泊、音乐喷泉、摩天轮、秋叶、冬景以及基希讷乌 Valea Trandafirilor 的更多画面。",
     "title": "玫瑰谷公园照片",
     "subtitle": "Valea Trandafirilor 湖泊、喷泉、摩天轮与四季景观",
-    "lead": "一组关于基希讷乌玫瑰谷公园（Parcul Valea Trandafirilor / Rose Valley Park）的视觉指南。每张照片都标注了场景、季节与所在位置。",
-    "verifiedNote": "信息最近核对于 2026 年 10 月。每张照片配有场景说明；公园全天免费，可随时拍摄。"
+    "lead": "一组关于基希讷乌玫瑰谷公园（Parcul Valea Trandafirilor / Rose Valley Park）的视觉指南。每张照片都标注了场景、季节与所在位置。"
   },
   "amusement": {
     "metaTitle": "玫瑰谷公园游乐园与摩天轮 – 基希讷乌",
@@ -471,11 +469,6 @@
     "wheelText": "摩天轮高约 20 米，是公园的制高点。缓慢旋转一周可俯瞰湖面、音乐喷泉广场以及周边住宅区。",
     "tipsTitle": "实用提示",
     "tipsText": "各项游乐设施通常单独购票，一般从上午晚些时候运营至傍晚，温暖季节营业时间更长。多数项目接受现金。游乐区紧邻湖边，距离 Decebal 大道音乐喷泉仅数分钟步行。",
-    "entranceTitle": "如何到达游乐区",
-    "entranceText": "游乐区紧邻湖边，距离 Decebal 大道音乐喷泉步行仅数分钟。从 Decebal 入口进入后，沿步道向湖边走，摩天轮与各项设施集中在岸边。Strada Valea Trandafirilor 是另一处主要入口。",
-    "dinnerTitle": "附近晚餐",
-    "dinnerText": "许多家庭会把游玩与用餐结合起来。位于 Strada Trandafirilor 4 的 Mi Piace 与 Strada Valea Trandafirilor 沿线的餐厅都很近；Arborilor 21 街的 MallDova 美食广场则提供更多的选择，乘短途车即可到达。",
-    "verifiedNote": "信息最近核对于 2026 年 10 月。游乐设施的开放时间与运营安排由现场运营方决定，请以到现场确认为准。",
     "faq": [
       {
         "q": "玫瑰谷公园有摩天轮吗？",
